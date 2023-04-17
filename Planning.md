@@ -1,5 +1,9 @@
 # Planning
 
+## Gantt
+
+![Image](Planning/Gantt_V1.png)
+
 ## Wekelijks
 
 Statusrapportage + onderhoud projectmanagement
