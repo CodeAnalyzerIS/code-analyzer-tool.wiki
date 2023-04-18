@@ -2,17 +2,17 @@
 
 ### SonarQube
 
-https://www.sonarsource.com/
+https://www.sonarsource.com/  
 https://sonarcloud.io/
 
 ### static analysis/ Roslyn
 
-https://learn.microsoft.com/en-us/dotnet/csharp/roslyn-sdk/ 
-https://www.youtube.com/watch?v=V4zqk4-LL1M 
-https://www.youtube.com/watch?v=w9T8pSVcX3Q 
+https://learn.microsoft.com/en-us/dotnet/csharp/roslyn-sdk/  
+https://www.youtube.com/watch?v=V4zqk4-LL1M  
+https://www.youtube.com/watch?v=w9T8pSVcX3Q  
 https://github.com/dotnet/roslyn/blob/main/docs/analyzers/Analyzer%20Actions%20Semantics.md
 
 
-https://stackoverflow.com/questions/40523510/sonarqube-with-custom-roslyn-based-rules
-https://github.com/SonarSource/sonarqube-roslyn-sdk
+https://stackoverflow.com/questions/40523510/sonarqube-with-custom-roslyn-based-rules  
+https://github.com/SonarSource/sonarqube-roslyn-sdk  
 https://github.com/semihokur/AsyncFixer
