@@ -15,4 +15,5 @@ https://github.com/dotnet/roslyn/blob/main/docs/analyzers/Analyzer%20Actions%20S
 
 https://stackoverflow.com/questions/40523510/sonarqube-with-custom-roslyn-based-rules  
 https://github.com/SonarSource/sonarqube-roslyn-sdk  
-https://github.com/semihokur/AsyncFixer
+https://github.com/semihokur/AsyncFixer  
+https://devblogs.microsoft.com/dotnet/how-to-write-a-roslyn-analyzer/
