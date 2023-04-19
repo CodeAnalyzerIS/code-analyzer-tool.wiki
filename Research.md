@@ -18,5 +18,5 @@ https://github.com/SonarSource/sonarqube-roslyn-sdk
 https://github.com/semihokur/AsyncFixer  
 https://github.com/Vannevelj/VSDiagnostics/blob/consoleapp/VSDiagnostics/VSDiagnostics.Console/Program.cs  
 
-https://devblogs.microsoft.com/dotnet/how-to-write-a-roslyn-analyzer/
-https://learn.microsoft.com/en-us/visualstudio/code-quality/how-to-run-code-analysis-manually-for-managed-code?view=vs-2022
+https://devblogs.microsoft.com/dotnet/how-to-write-a-roslyn-analyzer/  
+https://learn.microsoft.com/en-us/visualstudio/code-quality/how-to-run-code-analysis-manually-for-managed-code?view=vs-2022  
