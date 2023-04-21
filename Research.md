@@ -21,5 +21,10 @@ https://github.com/Vannevelj/VSDiagnostics/blob/consoleapp/VSDiagnostics/VSDiagn
 https://devblogs.microsoft.com/dotnet/how-to-write-a-roslyn-analyzer/  
 https://learn.microsoft.com/en-us/visualstudio/code-quality/how-to-run-code-analysis-manually-for-managed-code?view=vs-2022  
 
+### Plugin system
+MEF? -> wss outdated
+https://learn.microsoft.com/en-us/dotnet/core/tutorials/creating-app-with-plugin-support?source=recommendations
+
+
 ### Dockerizing C# Project
 https://learn.microsoft.com/en-us/dotnet/core/docker/build-container?tabs=windows
