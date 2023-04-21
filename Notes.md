@@ -13,3 +13,8 @@ mogelijke oplossing: NuGet wrapper die Analyzer package verbindt met onze eigen 
 
 ### CHECK
 Template generated code gebruikt .NET Framework 4.8 -> Frozen sinds 2019 -> Hervormen naar .NET 7?
+
+### plugin systeem requirements
+- rules aan/ uit zetten (per repo of globaal?) -> config file?
+- severity instellen?
+- 
