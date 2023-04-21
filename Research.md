@@ -11,6 +11,7 @@ https://learn.microsoft.com/en-us/dotnet/csharp/roslyn-sdk/
 https://www.youtube.com/watch?v=V4zqk4-LL1M  
 https://www.youtube.com/watch?v=w9T8pSVcX3Q  
 https://github.com/dotnet/roslyn/blob/main/docs/analyzers/Analyzer%20Actions%20Semantics.md
+https://learn.microsoft.com/en-us/dotnet/api/microsoft.codeanalysis.csharp.syntaxkind?view=roslyn-dotnet-4.3.0  
 
 
 https://stackoverflow.com/questions/40523510/sonarqube-with-custom-roslyn-based-rules  
