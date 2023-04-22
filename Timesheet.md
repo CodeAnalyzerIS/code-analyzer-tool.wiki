@@ -41,12 +41,12 @@
 | 17/04/23 | 12:30 - 17:00 | Verdere setup en Planning |
 | 18/04/23 | 08:30 - 12:00 | Onderzoek: statische analyse, Roslyn + experimenteren Roslyn in testproject |
 | 18/04/23 | 12:30 - 17:00 | Onderzoek: statische analyse, Roslyn + experimenteren Roslyn in testproject |
-| 19/04/23 | 08:30 - 12:00 |  |
-| 19/04/23 | 12:30 - 17:00 |  |
-| 20/04/23 | 08:30 - 12:00 |  |
-| 20/04/23 | 12:30 - 17:00 |  |
-| 21/04/23 | 08:30 - 12:00 |  |
-| 21/04/23 | 12:30 - 17:00 |  |
+| 19/04/23 | 08:30 - 12:00 | Onderzoek: statische analyse, Roslyn + experimenteren Roslyn in testproject + Schrijven nieuwe regel |
+| 19/04/23 | 12:30 - 17:00 | Schrijven van analyse regels |
+| 20/04/23 | 08:30 - 12:00 | Schrijven van analyse regels + onderzoek trigger |
+| 20/04/23 | 12:30 - 17:00 | Schrijven analyse regels + onderzoek webhook |
+| 21/04/23 | 08:30 - 12:00 | Onderzoek webhook + uitproberen webhook |
+| 21/04/23 | 12:30 - 17:00 | Onderzoek alternatieven aan webhook |
 
 ## Week 2
 
