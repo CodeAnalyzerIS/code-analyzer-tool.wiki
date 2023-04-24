@@ -23,6 +23,17 @@ Onderzoek/analyseren + planning + afbakening + experimenteren met SonarQube - me
 
 Analyseren/onderzoek + experimenteren + begin Proof of Concept.
 
+### Maandag - Woensdag
+Afwerken grote punten van onderzoek:
+* Code Analyzer: Hoe loskoppelen van Roslyn?
+* CI/CD: Onderzoek Github actions
+* CI/CD: Standalone tool: met docker of met executable? En hoe eraan geraken?
+* Plugins: Hoe plugins inladen? -> rekening houden met Hoe loskoppelen van Roslyn?
+
+### Woensdag - Vrijdag
+Begin proof of concept. Opzetten van project en architectuur in orde krijgen zodat implementatie afronden in week 3 vlotjes verloopt.
+
+
 ## Week 3
 
 Finaliseren eerste versie Proof of Concept.
