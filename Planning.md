@@ -31,7 +31,7 @@ Afwerken grote punten van onderzoek:
 * Plugins: Hoe plugins inladen? -> rekening houden met Hoe loskoppelen van Roslyn?
 
 ### Woensdag - Vrijdag
-Begin proof of concept. Opzetten van project en architectuur in orde krijgen zodat implementatie afronden in week 3 vlotjes verloopt.
+Begin proof of concept. Opzetten van project en architectuur in orde krijgen zodat implementatie PoC afronden in week 3 vlotjes verloopt.
 
 
 ## Week 3
