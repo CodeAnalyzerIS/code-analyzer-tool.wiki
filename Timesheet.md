@@ -19,8 +19,8 @@
 
 | Datum    |      Tijd     |    Taak    |
 |----------|---------------|------------|
-| 24/04/23 | 08:30 - 12:00 |  |
-| 24/04/23 | 12:30 - 17:00 |  |
+| 24/04/23 | 08:30 - 12:00 | Onderzoek: loskoppeling Roslyn in architectuur (analyse onafhankelijk maken van taal) |
+| 24/04/23 | 12:30 - 17:00 | Onderzoek: loskoppeling Roslyn in architectuur (analyse onafhankelijk maken van taal) |
 | 25/04/23 | 08:30 - 12:00 |  |
 | 25/04/23 | 12:30 - 17:00 |  |
 | 26/04/23 | 08:30 - 12:00 |  |
