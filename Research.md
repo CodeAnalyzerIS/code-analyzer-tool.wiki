@@ -29,3 +29,6 @@ https://learn.microsoft.com/en-us/dotnet/core/tutorials/creating-app-with-plugin
 
 ### Dockerizing C# Project
 https://learn.microsoft.com/en-us/dotnet/core/docker/build-container?tabs=windows
+
+### Executable
+https://learn.microsoft.com/en-us/dotnet/core/tools/global-tools  
