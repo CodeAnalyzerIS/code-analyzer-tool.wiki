@@ -52,8 +52,8 @@
 
 | Datum    |      Tijd     |    Taak    |
 |----------|---------------|------------|
-| 24/04/23 | 08:30 - 12:00 |  |
-| 24/04/23 | 12:30 - 17:00 |  |
+| 24/04/23 | 08:30 - 12:00 | Onderzoek: docker image, exec. of andere type in CI/CD pipeline + uitwerking docker image |
+| 24/04/23 | 12:30 - 17:00 | Uitwerking docker image + uitwerking dotnet tool + onderzoek: github actions & custom github action |
 | 25/04/23 | 08:30 - 12:00 |  |
 | 25/04/23 | 12:30 - 17:00 |  |
 | 26/04/23 | 08:30 - 12:00 |  |
