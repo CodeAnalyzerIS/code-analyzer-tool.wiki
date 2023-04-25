@@ -17,7 +17,6 @@ Template generated code gebruikt .NET Framework 4.8 -> Frozen sinds 2019 -> Herv
 ### plugin systeem requirements
 - rules aan/ uit zetten (per repo of globaal?) -> config file?
 - severity instellen?
-- 
 
 ### Roslyn analysis uncouplen:
 
@@ -25,7 +24,7 @@ Template generated code gebruikt .NET Framework 4.8 -> Frozen sinds 2019 -> Herv
 	- betekent ook dat custom non-roslyn rules een eigen compiler zouden nodig hebben om gelijkaardige functionaliteit te hebben (analyzers opgeroepen wanneer node gedetect wordt)
 	- eenvoudige oplossing: alle analyzers werken onafhankelijk en worden niet samen in 1 compilation uitgevoerd 
 		- Nadeel: INEFFICIENT
-	- Alternatieve oplossing: interface voor Analyzers die globaal iets analyzeren (maakt ook analyzers mogelijk die niet per see code analyzeren) dus heel de roslyn analyzer met de verschillende analyzers zou dan gebundeld zijn in 1 analyzer/ plugin  
-                - Main moet resultaat alle analyzers bundelen en doorsturen naar backend
-                  - Er moet dus een type zijn voor de results (a la Microsoft.CodeAnalysis.Diagnostic met type voor Location enz.)
+	- Alternatieve oplossing: interface voor Analyzers die globaal iets analyzeren (maakt ook analyzers mogelijk die niet per see code analyzeren) dus heel de roslyn analyzer met de verschillende analyzers zou dan gebundeld zijn in 1 analyzer/ plugin
+        - Main moet resultaat alle analyzers bundelen en doorsturen naar backend
+             - Er moet dus een type zijn voor de results (a la Microsoft.CodeAnalysis.Diagnostic met ook type voor Location enz.)
              - Regels en config ervan aan analyzer bundels toevoegen moet makkelijk blijven 
