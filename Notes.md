@@ -26,5 +26,5 @@ Template generated code gebruikt .NET Framework 4.8 -> Frozen sinds 2019 -> Herv
 		- Nadeel: INEFFICIENT
 	- Alternatieve oplossing: interface voor Analyzers die globaal iets analyzeren (maakt ook analyzers mogelijk die niet per see code analyzeren) dus heel de roslyn analyzer met de verschillende analyzers zou dan gebundeld zijn in 1 analyzer/ plugin
         - Main moet resultaat alle analyzers bundelen en doorsturen naar backend
-             - Er moet dus een type zijn voor de results (a la Microsoft.CodeAnalysis.Diagnostic met ook type voor Location enz.)
+             - Er moet dus een type zijn voor de results (a la Microsoft.CodeAnalysis.Diagnostic met ook type voor Location, Severity, enz.)
              - Regels en config ervan aan analyzer bundels toevoegen moet makkelijk blijven 
