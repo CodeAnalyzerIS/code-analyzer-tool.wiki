@@ -1,5 +1,7 @@
 Focus/ selling point tegenover SonarQube: laagdrempelig, easy to configure, user-friendly.
 
+Nuget als plugin systeem => not possible
+
 CodeMetrix bekijken om complexiteitscore na te kijken. Regels baseren op literatuur?
 
 Kijken wat de trigger is (wanneer wordt de analyse uitgevoerd).
