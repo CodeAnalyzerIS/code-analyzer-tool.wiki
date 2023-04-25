@@ -23,7 +23,7 @@ Template generated code gebruikt .NET Framework 4.8 -> Frozen sinds 2019 -> Herv
 
 - moeilijk om interface te schrijven die op gelijkaardige manier werkt met initialze() en RegisterSyntaxNodeAction
 	- betekent ook dat custom non-roslyn rules een eigen compiler zouden nodig hebben om gelijkaardige functionaliteit te hebben (analyzers opgeroepen wanneer node gedetect wordt)
-	- eenvoudige oplossing: alle analyzers werken onafhankelijk en worden niet samen in 1 compilation uitgevoerd => INEFFICIENT
-		- Nadeel: 
+	- eenvoudige oplossing: alle analyzers werken onafhankelijk en worden niet samen in 1 compilation uitgevoerd 
+		- Nadeel: INEFFICIENT
 	- Alternatieve oplossing: interface voor Analyzers die globaal iets analyzeren (maakt ook analyzers mogelijk die niet per see code analyzeren) dus heel de roslyn analyzer met de verschillende analyzers zou dan gebundeld zijn in 1 analyzer/ plugin
 		- Nadeel: lijkt mss te hard op gwn if() -> Roslyn, else() -> custom
