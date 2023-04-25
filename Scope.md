@@ -4,7 +4,7 @@
 * Hoeveelheid regels?
     * Architectuur moet bewezen worden: 3a4 moeilijke regels!!!
     * Heel wat makkelijke regels => mooi voor de demo (zoveel als mogelijk indien de tijd het toe laat)
-	* Voor de demo => duidelijk maken waarom iets moeilijk is.
+        * Voor de demo => duidelijk maken waarom iets moeilijk is.
     * Configurabiliteit van de regels (severity, parameters vd regel (max aantal ctor parameters))
 
 ## Model vd applicatie
