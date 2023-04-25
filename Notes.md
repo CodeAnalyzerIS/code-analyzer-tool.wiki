@@ -26,3 +26,6 @@ Template generated code gebruikt .NET Framework 4.8 -> Frozen sinds 2019 -> Herv
 	- eenvoudige oplossing: alle analyzers werken onafhankelijk en worden niet samen in 1 compilation uitgevoerd 
 		- Nadeel: INEFFICIENT
 	- Alternatieve oplossing: interface voor Analyzers die globaal iets analyzeren (maakt ook analyzers mogelijk die niet per see code analyzeren) dus heel de roslyn analyzer met de verschillende analyzers zou dan gebundeld zijn in 1 analyzer/ plugin
+             - Main moet resultaat alle analyzers bundelen en doorsturen naar backend
+                  - Er moet dus een type zijn voor de results (a la Microsoft.CodeAnalysis.Diagnostic met type voor Location enz.)
+             - Regels en config ervan aan analyzer bundels toevoegen moet makkelijk blijven 
