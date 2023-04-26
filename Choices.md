@@ -20,6 +20,16 @@ Gaan we tool lokaal runnen of op de service runnen?
 ## Analyzer
 Gebruik maken van Roslyn
 
+Voordeel
+- Krachtige compiler
+- Ready-made API
+    - Diagnostic, Syntax Kinds, ...
+- Veel inspiratie bronnen: bestaande Roslyn Analyzers
+    - Mogelijkheid om deze in te bouwen als plugin
+
+Nadeel
+- Sterk gekoppeld aan C#/ Visual Basic
+    - Architectuur kan zo gemaakt worden dat non-Roslyn analyse mogelijk is, maar dan is daar geen framework voor voorzien
 
 ## Plugin systeem
 ### NuGet
