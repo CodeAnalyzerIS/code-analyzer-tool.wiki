@@ -19,5 +19,13 @@ Gaan we tool lokaal runnen of op de service runnen?
 
 ## Plugin systeem
 
-Eerst dachten we Nuget packages te kunnen gebruiken als plugin system maar TODOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+Eerst dachten we Nuget packages te kunnen gebruiken als plugin systeem
+- idee:
+    - Ready-made oplossing
+    - Bestaande Roslyn Analysers als Nuget packages kunnen inladen
+- problemen:
+    - Plugins at runtime inladen gaat niet
+    - Bestaande Nuget package Roslyn Analysers zijn niet ge-exposed dus enkel met reflectie mogelijk wat zijn eigen problemen meebrengt
+    - Versie conflicten met bestaande Roslyn Analysers
+=> Conclusie: Not viable
 
