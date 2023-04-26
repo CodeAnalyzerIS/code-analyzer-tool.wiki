@@ -6,4 +6,6 @@ Onderzoek naar alle triggers: Webhook, CI/CD pipeline, ...
  -> Custom github action voor gemakkelijker opzetten als eindgebruiker in github.  
 
 ## Hoe tool gebruiken na trigger?
-### Locaal runnen
+### Lokaal runnen
+
+
