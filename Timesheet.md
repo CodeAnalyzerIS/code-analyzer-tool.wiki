@@ -56,8 +56,8 @@
 | 24/04/23 | 12:30 - 17:00 | Uitwerking docker image + uitwerking dotnet tool + onderzoek: github actions & custom github action |
 | 25/04/23 | 08:30 - 12:00 | Onderzoek custom github actions + eigen test github action uitwerken |
 | 25/04/23 | 12:30 - 17:00 | Eigen github action uitwerken + ondersteuning plugin systeem in dotnet tool krijgen |
-| 26/04/23 | 08:30 - 12:00 |  |
-| 26/04/23 | 12:30 - 17:00 |  |
+| 26/04/23 | 08:30 - 12:00 | Documentatie over technische keuzes + Begonnen met aanmaken van issues op Github voor PoC |
+| 26/04/23 | 12:30 - 17:00 | Aanmaken van issues op Github voor PoC |
 | 27/04/23 | 08:30 - 12:00 |  |
 | 27/04/23 | 12:30 - 17:00 |  |
 | 28/04/23 | 08:30 - 12:00 |  |
