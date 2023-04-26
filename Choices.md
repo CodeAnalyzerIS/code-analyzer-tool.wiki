@@ -18,7 +18,8 @@ Gaan we tool lokaal runnen of op de service runnen?
     - Data versturen naar service via API  
 
 ## Analyzer
-Gebruik maken van Roslyn
+
+### Gebruik maken van Roslyn
 
 - Voordelen
     - Krachtige compiler
