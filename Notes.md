@@ -30,3 +30,8 @@ Template generated code gebruikt .NET Framework 4.8 -> Frozen sinds 2019 -> Herv
         - Main moet resultaat alle analyzers bundelen en doorsturen naar backend
              - Er moet dus een type zijn voor de results (a la Microsoft.CodeAnalysis.Diagnostic met ook type voor Location, Severity, enz.)
              - Regels en config ervan aan analyzer bundels toevoegen moet makkelijk blijven 
+
+### Plugin syteem idee alternatief?
+- reflection?
+- Dependency injection??????
+- nuget package????
