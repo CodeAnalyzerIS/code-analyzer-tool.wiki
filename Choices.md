@@ -8,4 +8,7 @@ Onderzoek naar alle triggers: Webhook, CI/CD pipeline, ...
 ## Hoe tool gebruiken na trigger?
 ### Lokaal runnen
 
+## Plugin systeem
+
+Eerst dachten we Nuget packages te kunnen gebruiken als plugin system maar TODOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
 
