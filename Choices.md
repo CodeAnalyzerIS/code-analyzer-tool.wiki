@@ -18,7 +18,7 @@ Gaan we tool lokaal runnen of op de service runnen?
  -> Data versturen naar service via API  
 
 ## Plugin systeem
-
+### Nuget
 Eerst dachten we Nuget packages te kunnen gebruiken als plugin systeem
 - idee:
     - Ready-made oplossing
