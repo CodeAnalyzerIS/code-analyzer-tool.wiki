@@ -26,6 +26,6 @@ Eerst dachten we Nuget packages te kunnen gebruiken als plugin systeem
 - problemen:
     - Plugins at runtime inladen gaat niet
     - Bestaande Nuget package Roslyn Analysers zijn niet ge-exposed dus enkel met reflectie mogelijk wat zijn eigen problemen meebrengt
-    - Versie conflicten met bestaande Roslyn Analysers
+    - Versie conflicten met bestaande Roslyn Analysers  
 => Conclusie: Not viable
 
