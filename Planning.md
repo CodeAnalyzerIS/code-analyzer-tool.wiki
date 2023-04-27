@@ -33,6 +33,10 @@ Afwerken grote punten van onderzoek:
 ### Woensdag - Vrijdag
 Begin proof of concept. Opzetten van project en architectuur in orde krijgen zodat implementatie PoC afronden in week 3 vlotjes verloopt.
 
+- Aanmaken van issues
+- Opstellen diagram architectuur
+- Verdeling van een aantal issues
+
 
 ## Week 3
 
