@@ -2,7 +2,7 @@
 
 ## Gantt
 
-![Image](https://github.com/alexanderwuytsIS/csharp_code_analyzer/blob/main/Planning/Gantt_V1.png)
+![Image](https://github.com/alexanderwuytsIS/csharp_code_analyzer/blob/main/Documentation/Planning/Gantt_V1.png)
 
 ## Wekelijks
 
