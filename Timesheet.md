@@ -58,7 +58,7 @@
 | 25/04/23 | 12:30 - 17:00 | Eigen github action uitwerken + ondersteuning plugin systeem in dotnet tool krijgen |
 | 26/04/23 | 08:30 - 12:00 | Documentatie over technische keuzes + Begonnen met aanmaken van issues op Github voor PoC |
 | 26/04/23 | 12:30 - 17:00 | Aanmaken van issues op Github voor PoC |
-| 27/04/23 | 08:30 - 12:00 |  |
+| 27/04/23 | 08:30 - 12:00 | Diagram architectuur |
 | 27/04/23 | 12:30 - 17:00 | Systeem voor Externe + Interne Roslyn Plugin regels maken |
 | 28/04/23 | 08:30 - 12:00 |  |
 | 28/04/23 | 12:30 - 17:00 |  |
