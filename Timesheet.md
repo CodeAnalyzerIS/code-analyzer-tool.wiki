@@ -25,8 +25,8 @@
 | 25/04/23 | 12:30 - 17:00 | Experimenteren met plugin systeem |
 | 26/04/23 | 08:30 - 12:00 | Documentatie over technische keuzes + Begonnen met aanmaken van issues op Github voor PoC |
 | 26/04/23 | 12:30 - 17:00 | Aanmaken van issues op Github voor PoC |
-| 27/04/23 | 08:30 - 12:00 |  |
-| 27/04/23 | 12:30 - 17:00 |  |
+| 27/04/23 | 08:30 - 12:00 | diagram architectuur |
+| 27/04/23 | 12:30 - 17:00 | Systeem voor Externe + Interne Roslyn Plugin regels maken |
 | 28/04/23 | 08:30 - 12:00 |  |
 | 28/04/23 | 12:30 - 17:00 |  |
 
@@ -59,6 +59,6 @@
 | 26/04/23 | 08:30 - 12:00 | Documentatie over technische keuzes + Begonnen met aanmaken van issues op Github voor PoC |
 | 26/04/23 | 12:30 - 17:00 | Aanmaken van issues op Github voor PoC |
 | 27/04/23 | 08:30 - 12:00 |  |
-| 27/04/23 | 12:30 - 17:00 |  |
+| 27/04/23 | 12:30 - 17:00 | Systeem voor Externe + Interne Roslyn Plugin regels maken |
 | 28/04/23 | 08:30 - 12:00 |  |
 | 28/04/23 | 12:30 - 17:00 |  |
