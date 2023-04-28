@@ -44,6 +44,7 @@ LineIsTooLongAnalyzer source code: https://github.com/JosefPihrt/Roslynator/blob
 Extensions for getting AnalyzerConfigOptions  
 https://github.com/JosefPihrt/Roslynator/blob/56128e43a83749379e54e854a74451d5e6609422/src/Common/Extensions/CommonExtensions.cs#L130
 
+The interesting part:  
 `internal static AnalyzerConfigOptions GetConfigOptions(this SyntaxNodeAnalysisContext context) {`  
 `    return context.Options.AnalyzerConfigOptionsProvider.GetOptions(context.Node.SyntaxTree);`  
 `}`  
@@ -51,3 +52,7 @@ https://github.com/JosefPihrt/Roslynator/blob/56128e43a83749379e54e854a74451d5e6
 `internal static AnalyzerConfigOptions GetConfigOptions(this SyntaxTreeAnalysisContext context) {`  
 `    return context.Options.AnalyzerConfigOptionsProvider.GetOptions(context.Tree);`  
 `}`  
+
+Config file template?: https://github.com/JosefPihrt/Roslynator/blob/main/src/Formatting.Analyzers/Formatting.Analyzers.Template.xml  
+Config file?: https://github.com/JosefPihrt/Roslynator/blob/main/src/Formatting.Analyzers/Formatting.Analyzers.xml  
+
