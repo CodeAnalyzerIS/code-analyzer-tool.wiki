@@ -34,6 +34,8 @@ https://learn.microsoft.com/en-us/dotnet/core/docker/build-container?tabs=window
 https://learn.microsoft.com/en-us/dotnet/core/tools/global-tools 
 
 ### Configuring Parameters for Roslyn Analyzers: 
+https://learn.microsoft.com/en-us/dotnet/fundamentals/code-analysis/configuration-files#global-analyzerconfig
+
 #### Roslynator Example: LineIsTooLongAnalyzer
 
 List of Analyzers: https://github.com/JosefPihrt/Roslynator/blob/main/docs/analyzers/README.md  
