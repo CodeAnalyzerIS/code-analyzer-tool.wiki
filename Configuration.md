@@ -5,25 +5,27 @@ This config is written in Json and you can configure your code analyzer followin
 To get an empty template, you can copy the following:  
 ```
 {
-   api_url: ,
-   pluginsPath: , (always relative to the root repository)
-   plugins: []
+   "api_url": "",
+   "pluginsPath": "", (always relative to the root repository)
+   "plugins": []
 }
 ```
 
 An example for an implemented config could be:  
 ```
 {
-   api_url: www.google.com,
-   pluginsPath: CAT/
-   plugins: [
-      Roslyn:
-         rules: [
-             BraceAnalyzer: {
-                  enabled: true
-                  (extra parameters)
-             }
-         ]
+   "api_url": "www.google.com",
+   "pluginsPath": "CAT/",
+   "plugins": [
+	{
+      "pluginName": "Roslyn",
+      "rules": [
+	    {
+           "ruleName": "BraceAnalyzer",
+           "enabled": true
+        }
+      ]
+	}
    ]
 }
 ```
