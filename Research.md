@@ -1,12 +1,11 @@
-## Sources
-
-### SonarQube
+## SonarQube
 
 https://www.sonarsource.com/  
 https://sonarcloud.io/
 
+---
 
-### static analysis/ Roslyn
+## static analysis/ Roslyn
 
 https://learn.microsoft.com/en-us/dotnet/csharp/roslyn-sdk/  
 https://www.youtube.com/watch?v=V4zqk4-LL1M  
@@ -23,25 +22,28 @@ https://github.com/Vannevelj/VSDiagnostics/blob/consoleapp/VSDiagnostics/VSDiagn
 https://devblogs.microsoft.com/dotnet/how-to-write-a-roslyn-analyzer/  
 https://learn.microsoft.com/en-us/visualstudio/code-quality/how-to-run-code-analysis-manually-for-managed-code?view=vs-2022  
 
+---
 
-### Plugin system
+## Plugin system
 MEF? -> wss outdated  
 https://learn.microsoft.com/en-us/dotnet/core/tutorials/creating-app-with-plugin-support?source=recommendations  
 
+---
 
-### Dockerizing C# Project
+## Dockerizing C# Project
 https://learn.microsoft.com/en-us/dotnet/core/docker/build-container?tabs=windows
 
+---
 
-### Executable
+## Executable
 https://learn.microsoft.com/en-us/dotnet/core/tools/global-tools 
 
+---
 
-### Configuring Parameters for Roslyn Analyzers: 
+## Configuring Parameters for Roslyn Analyzers: 
 https://learn.microsoft.com/en-us/dotnet/fundamentals/code-analysis/configuration-files#global-analyzerconfig
 
-
-#### Roslynator Example: LineIsTooLongAnalyzer
+### Roslynator Example: LineIsTooLongAnalyzer
 
 List of Analyzers: https://github.com/JosefPihrt/Roslynator/blob/main/docs/analyzers/README.md  
 LineIsTooLongAnalyzer documentation: https://github.com/JosefPihrt/Roslynator/blob/main/docs/analyzers/RCS0056.md  
