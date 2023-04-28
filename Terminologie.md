@@ -6,9 +6,5 @@ Analyse programma dat de, door de plugin zelf gespecificeerde, bestanden van de 
 
 ### Rule:
 Deel van een plugin dat verwijst naar een specifieke richtlijn of voorschrift die wordt gebruikt om code te analyseren en eventuele problemen te detecteren.
-OF
-Deel van een plugin dat aftoetst of bepaalde condities die een probleem vormen wel of niet voldaan zijn en dit teruggeeft.
-
-TODO:
-hoeveel rules kan een plugin hebben bv 1 op veel, etz.
-diagrammen architectuur, enz.
+OF  
+Deel van een plugin dat aftoetst of specifieke condities die een probleem aantonen wel of niet voldaan zijn en dit teruggeeft.
