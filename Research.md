@@ -31,4 +31,23 @@ https://learn.microsoft.com/en-us/dotnet/core/tutorials/creating-app-with-plugin
 https://learn.microsoft.com/en-us/dotnet/core/docker/build-container?tabs=windows
 
 ### Executable
-https://learn.microsoft.com/en-us/dotnet/core/tools/global-tools  
+https://learn.microsoft.com/en-us/dotnet/core/tools/global-tools 
+
+### Configuring Parameters for Roslyn Analyzers: 
+#### Roslynator Example: LineIsTooLongAnalyzer
+
+List of Analyzers: https://github.com/JosefPihrt/Roslynator/blob/main/docs/analyzers/README.md  
+LineIsTooLongAnalyzer documentation: https://github.com/JosefPihrt/Roslynator/blob/main/docs/analyzers/RCS0056.md  
+LineIsTooLongAnalyzer source code: https://github.com/JosefPihrt/Roslynator/blob/main/src/Formatting.Analyzers/CSharp/LineIsTooLongAnalyzer.cs  
+
+
+Extensions for getting AnalyzerConfigOptions  
+https://github.com/JosefPihrt/Roslynator/blob/56128e43a83749379e54e854a74451d5e6609422/src/Common/Extensions/CommonExtensions.cs#L130
+
+`internal static AnalyzerConfigOptions GetConfigOptions(this SyntaxNodeAnalysisContext context) {`  
+`    return context.Options.AnalyzerConfigOptionsProvider.GetOptions(context.Node.SyntaxTree);`  
+`}`  
+
+`internal static AnalyzerConfigOptions GetConfigOptions(this SyntaxTreeAnalysisContext context) {`  
+`    return context.Options.AnalyzerConfigOptionsProvider.GetOptions(context.Tree);`  
+`}`  
