@@ -1,0 +1,29 @@
+# Configuring the Code Analyzer Tool (CAT)
+To configure the Code Analyzer tool, you have to add a config file called CATConfig to the root of your project.  
+This config is written in Json and you can configure your code analyzer following the guidelines.  
+
+To get an empty template, you can copy the following:  
+```
+{
+   api_url: ,
+   pluginsPath: , (always relative to the root repository)
+   plugins: []
+}
+```
+
+An example for an implemented config could be:  
+```
+{
+   api_url: www.google.com,
+   pluginsPath: CAT/
+   plugins: [
+      Roslyn:
+         rules: [
+             BraceAnalyzer: {
+                  enabled: true
+                  (extra parameters)
+             }
+         ]
+   ]
+}
+```
