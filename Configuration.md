@@ -17,15 +17,15 @@ An example for an implemented config could be:
    "api_url": "www.google.com",
    "pluginsPath": "CAT/",
    "plugins": [
-	{
+    {
       "pluginName": "Roslyn",
       "rules": [
-	    {
+	{
            "ruleName": "BraceAnalyzer",
            "enabled": true
         }
       ]
-	}
+    }
    ]
 }
 ```
