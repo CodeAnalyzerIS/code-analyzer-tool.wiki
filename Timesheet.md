@@ -28,7 +28,7 @@
 | 27/04/23 | 08:30 - 12:00 | diagram architectuur |
 | 27/04/23 | 12:30 - 17:00 | Systeem voor Externe + Interne Roslyn Plugin regels maken |
 | 28/04/23 | 08:30 - 12:00 | Plugin API |
-| 28/04/23 | 12:30 - 17:00 |  |
+| 28/04/23 | 12:30 - 17:00 | Plugin API + Onderzoek: parameters doorgeven aan regels van Roslyn Plugin  |
 
 
 # Alexander
