@@ -60,5 +60,5 @@
 | 26/04/23 | 12:30 - 17:00 | Aanmaken van issues op Github voor PoC |
 | 27/04/23 | 08:30 - 12:00 | Issue beschrijving aangepast + Diagram architectuur |
 | 27/04/23 | 12:30 - 17:00 | Systeem voor Externe + Interne Roslyn Plugin regels maken |
-| 28/04/23 | 08:30 - 12:00 |  |
-| 28/04/23 | 12:30 - 17:00 |  |
+| 28/04/23 | 08:30 - 12:00 | Roslyn Plugin: Rule Loader |
+| 28/04/23 | 12:30 - 17:00 | Roslyn Plugin: Rule Loader + Configuratie |
