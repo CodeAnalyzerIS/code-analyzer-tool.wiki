@@ -1,4 +1,6 @@
 # Waarom bepaalde keuzes?
+
+TODO waarom runnen op pipeline ipv backend
 ## Trigger
 Onderzoek naar alle triggers: Webhook, CI/CD pipeline, ...  
 - Webhook niet mogelijk voor private repositories = deal breaker, want geen value voor Info Support.  
