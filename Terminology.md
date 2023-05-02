@@ -1,6 +1,6 @@
 ## English
 ### Code Analyzer Tool (C.A.T.):
-The main application that loads all plugins, executes them and bundles the results from them. These bundled results are then sent to the backend API of the Code Analyzer Service.
+The main application that loads all plugins, executes them and bundles the results from them. These bundled results are then sent to the backend API of the Code Analyzer Service. The C.A.T. runs on the pipeline of each user's repositories.
 
 ### Code Analyzer Service (C.A.S.):
 The C.A.S. contains a front and a backend, it processes analysis results provided by the C.A.T. and presents it on a web interface. Each user needs to host their own C.A.S. .
@@ -17,7 +17,7 @@ Part of a plugin that checks off and reports whether or not specific conditions 
 ## Nederlands
 
 ### Code Analyzer Tool (C.A.T.): 
-De hoofdapplicatie dat alle plugins inlaadt, uitvoert en hiervan de resultaten bundelt. Deze gebundelde resultaten worden doorgestuurd naar de backend API van de Code Analyzer Service.
+De hoofdapplicatie dat alle plugins inlaadt, uitvoert en hiervan de resultaten bundelt. Deze gebundelde resultaten worden doorgestuurd naar de backend API van de Code Analyzer Service. De C.A.T. draait op de pipeline van de repositories van elke gebruiker.
 
 ### Code Analyzer Service (C.A.S.):
 De C.A.S. bevat een front- en een backend, verwerkt de door de C.A.T. verstrekte analyseresultaten en presenteert deze op een webinterface. Elke gebruiker moet zijn eigen C.A.S. hosten.
