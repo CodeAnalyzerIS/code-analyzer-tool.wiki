@@ -33,3 +33,84 @@ An example for an implemented config could be:
    ]
 }
 ```
+
+Make sure to follow this Json Schema to be able to run the analyzer:
+
+```
+{
+  "definitions": {
+    "PluginConfig": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "pluginName": {
+          "type": "string"
+        },
+        "rules": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/RuleConfig"
+          }
+        }
+      },
+      "required": [
+        "pluginName",
+        "rules"
+      ]
+    },
+    "RuleConfig": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "ruleName": {
+          "type": "string"
+        },
+        "enabled": {
+          "type": "boolean"
+        },
+        "options": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "additionalProperties": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      },
+      "required": [
+        "ruleName",
+        "enabled",
+        "options"
+      ]
+    }
+  },
+  "type": "object",
+  "properties": {
+    "apiUrl": {
+      "type": "string"
+    },
+    "pluginsPath": {
+      "type": "string"
+    },
+    "plugins": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/PluginConfig"
+      }
+    }
+  },
+  "required": [
+    "apiUrl",
+    "pluginsPath",
+    "plugins"
+  ]
+}
+```
