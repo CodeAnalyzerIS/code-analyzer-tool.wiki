@@ -9,8 +9,8 @@ The C.A.S. contains a front and a backend, it processes analysis results provide
 Analysis program that analyzes the files, specified by the plugin itself, from the repository and from these the the results are processed and sent back to the CAT.
 
 ### Rule:
-Part of a plugin that refers to a specific guideline or rule used to analyze code and detect any problems.
-OR
+Part of a plugin that refers to a specific guideline or rule used to analyze code and detect any problems.  
+OR  
 Part of a plugin that checks off and reports whether or not specific conditions showing a problem are met.
 
 ---
