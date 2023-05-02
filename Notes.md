@@ -1,3 +1,5 @@
+## Enabled/ Disabled afdwingen in RuleLoader ipv .editorconfig or AdditionalText  !IMPORTANT!
+
 Focus/ selling point tegenover SonarQube: laagdrempelig, easy to configure, user-friendly.
 
 Nuget als plugin systeem => not possible
