@@ -5,7 +5,7 @@ This config is written in Json and you can configure your code analyzer followin
 To get an empty template, you can copy the following:  
 ```
 {
-   "api_url": "",
+   "apiUrl": "",
    "pluginsPath": "", (always relative to the root repository)
    "plugins": []
 }
@@ -14,7 +14,7 @@ To get an empty template, you can copy the following:
 An example for an implemented config could be:  
 ```
 {
-   "api_url": "www.google.com",
+   "apiUrl": "www.google.com",
    "pluginsPath": "CAT/",
    "plugins": [
     {
