@@ -101,7 +101,7 @@
 | 01/05/23 | 08:30 - 12:00 | Feestdag |
 | 01/05/23 | 12:30 - 17:00 | Feestdag |
 | 02/05/23 | 08:30 - 12:00 | Configuratie inladen + omzetten om te gebruiken gebruik makende van JsonSchema|
-| 02/05/23 | 12:30 - 17:00 | |
+| 02/05/23 | 12:30 - 17:00 | Rule Loader: configuration |
 | 03/05/23 | 08:30 - 12:00 | |
 | 03/05/23 | 12:30 - 17:00 | |
 | 04/05/23 | 08:30 - 12:00 | |
