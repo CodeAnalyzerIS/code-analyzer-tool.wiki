@@ -17,19 +17,20 @@ An example for an implemented config could be:
    "apiUrl": "www.google.com",
    "pluginsPath": "CAT/",
    "plugins": [
-	{
+    {
       "pluginName": "Roslyn",
       "enabled": true,
       "rules": [
 	 {
            "ruleName": "BraceAnalyzer",
            "enabled": true,
-           "severity": info,
-		   "options": {
-			   "key1": "value1",
-			   "key2": "value2"
+           "severity": "Info",
+           "options": {
+	        "key1": "value1",
+		"key2": "value2"
+                (note that it's always "string": "string" even if it is a boolean, int, ...)
+           }
          }
-        }
       ]
     }
    ]
@@ -50,6 +51,9 @@ Make sure to follow this Json Schema to be able to run the analyzer:
         "pluginName": {
           "type": "string"
         },
+        "enabled": {
+          "type": "boolean"
+        },
         "rules": {
           "type": "array",
           "items": {
@@ -59,6 +63,7 @@ Make sure to follow this Json Schema to be able to run the analyzer:
       },
       "required": [
         "pluginName",
+        "enabled",
         "rules"
       ]
     },
@@ -73,6 +78,14 @@ Make sure to follow this Json Schema to be able to run the analyzer:
         },
         "enabled": {
           "type": "boolean"
+        },
+        "severity": {
+          "type": "string",
+          "enum": [
+            "Info",
+            "Warning",
+            "Error"
+          ]
         },
         "options": {
           "type": [
@@ -90,6 +103,7 @@ Make sure to follow this Json Schema to be able to run the analyzer:
       "required": [
         "ruleName",
         "enabled",
+        "severity",
         "options"
       ]
     }
