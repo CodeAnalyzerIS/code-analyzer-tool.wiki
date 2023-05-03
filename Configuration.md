@@ -19,13 +19,15 @@ An example for an implemented config could be:
    "plugins": [
 	{
       "pluginName": "Roslyn",
+      "enabled": true,
       "rules": [
 	 {
            "ruleName": "BraceAnalyzer",
            "enabled": true,
+           "severity": info,
 		   "options": {
-			   "test": "value",
-			   "test2": "value2"
+			   "key1": "value1",
+			   "key2": "value2"
          }
         }
       ]
