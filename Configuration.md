@@ -30,7 +30,23 @@ An example for an implemented config could be:
 		"key2": "value2"
                 (note that it's always "string": "string" even if it is a boolean, int, ...)
            }
-         }
+         },
+         {
+           "ruleName": "NoAssertion",
+           "enabled": true,
+           "severity": "Error",
+           "options": {
+	        
+           }
+          },
+	  {
+           "ruleName": "NamespaceCheck",
+           "enabled": true,
+           "severity": "Error",
+           "options": {
+		"namespace": "com.infosupport"
+           }
+          }
       ]
     }
    ]
