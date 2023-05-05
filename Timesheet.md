@@ -104,10 +104,10 @@
 | 02/05/23 | 12:30 - 17:00 | Roslyn Plugin: configuration |
 | 03/05/23 | 08:30 - 12:00 | Roslyn Plugin: configuration |
 | 03/05/23 | 12:30 - 17:00 | Roslyn Plugin: configuration |
-| 04/05/23 | 08:30 - 12:00 | |
-| 04/05/23 | 12:30 - 17:00 | |
-| 05/05/23 | 08:30 - 12:00 | |
-| 05/05/23 | 12:30 - 17:00 | |
+| 04/05/23 | 08:30 - 12:00 | Roslyn Plugin: Rule API |
+| 04/05/23 | 12:30 - 17:00 | Roslyn Plugin: Rule API + Roslyn Plugin: NamespaceCheck (regel) |
+| 05/05/23 | 08:30 - 12:00 | Automate packaging + Plugin Loader|
+| 05/05/23 | 12:30 - 17:00 | Automate Packaging|
 
 ## Week 4
 
