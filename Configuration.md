@@ -7,6 +7,7 @@ To get an empty template, you can copy the following:
 {
    "apiUrl": "",
    "pluginsPath": "", (always relative to the root repository)
+   "builtInPlugins" : [],
    "plugins": []
 }
 ```
@@ -16,7 +17,7 @@ An example for an implemented config could be:
 {
    "apiUrl": "www.google.com",
    "pluginsPath": "CAT/",
-   "plugins": [
+   "builtInPlugins": [
     {
       "pluginName": "Roslyn",
       "enabled": true,
@@ -49,7 +50,8 @@ An example for an implemented config could be:
           }
       ]
     }
-   ]
+   ],
+   "plugins": []
 }
 ```
 
@@ -67,6 +69,15 @@ Make sure to follow this Json Schema to be able to run the analyzer:
         "pluginName": {
           "type": "string"
         },
+        "assemblyName": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "folderName": {
+          "type": "string"
+        },
         "enabled": {
           "type": "boolean"
         },
@@ -79,6 +90,7 @@ Make sure to follow this Json Schema to be able to run the analyzer:
       },
       "required": [
         "pluginName",
+        "folderName",
         "enabled",
         "rules"
       ]
@@ -132,6 +144,12 @@ Make sure to follow this Json Schema to be able to run the analyzer:
     "pluginsPath": {
       "type": "string"
     },
+    "builtInPlugins": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/PluginConfig"
+      }
+    },
     "plugins": {
       "type": "array",
       "items": {
@@ -142,6 +160,7 @@ Make sure to follow this Json Schema to be able to run the analyzer:
   "required": [
     "apiUrl",
     "pluginsPath",
+    "builtInPlugins",
     "plugins"
   ]
 }
