@@ -51,7 +51,23 @@ An example for an implemented config could be:
       ]
     }
    ],
-   "plugins": []
+   "plugins": [
+    	{
+      "pluginName": "ReadMe",
+	  "folderName": "readme",
+	  "assemblyName": "ReadmePlugin.dll",
+      "enabled": false,
+      "rules": [
+	 {
+           "ruleName": "ReadmeRule",
+           "enabled": true,
+           "severity": "Info",
+           "options": {
+           }
+         }
+      ]
+    }
+    ]
 }
 ```
 
