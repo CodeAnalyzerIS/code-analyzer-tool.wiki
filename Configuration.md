@@ -54,11 +54,11 @@ An example for an implemented config could be:
    "plugins": [
     {
       "pluginName": "ReadMe",
-	  "folderName": "readme",
-	  "assemblyName": "ReadmePlugin.dll",
+      "folderName": "readme",
+      "assemblyName": "ReadmePlugin.dll",
       "enabled": false,
       "rules": [
-	 {
+         {
            "ruleName": "ReadmeRule",
            "enabled": true,
            "severity": "Info",
