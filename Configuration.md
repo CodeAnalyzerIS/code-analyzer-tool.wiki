@@ -20,6 +20,7 @@ An example for an implemented config could be:
    "builtInPlugins": [
     {
       "pluginName": "Roslyn",
+      "folderName": "Roslyn",
       "enabled": true,
       "rules": [
 	 {
