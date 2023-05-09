@@ -52,7 +52,7 @@ An example for an implemented config could be:
     }
    ],
    "plugins": [
-    	{
+    {
       "pluginName": "ReadMe",
 	  "folderName": "readme",
 	  "assemblyName": "ReadmePlugin.dll",
