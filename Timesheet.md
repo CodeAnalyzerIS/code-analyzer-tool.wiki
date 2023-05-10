@@ -130,8 +130,8 @@
 |----------|---------------|------------|
 | 08/05/23 | 08:30 - 12:00 | Automate packaging |
 | 08/05/23 | 12:30 - 17:00 | WebAPI backend test project + Plugin Loader |
-| 09/05/23 | 08:30 - 12:00 | |
-| 09/05/23 | 12:30 - 17:00 | |
+| 09/05/23 | 08:30 - 12:00 | Plugin Loader (fixing and merging support) |
+| 09/05/23 | 12:30 - 17:00 | Roslyn Plugin: Add simple external rule (license check) |
 | 10/05/23 | 08:30 - 12:00 | |
 | 10/05/23 | 12:30 - 17:00 | |
 | 11/05/23 | 08:30 - 12:00 | |
