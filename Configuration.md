@@ -2,6 +2,10 @@
 To configure the Code Analyzer tool, you have to add a config file called `CATConfig.json` to the root of your project.  
 This config is written in Json and you can configure your code analyzer following the guidelines.  
 
+When you run the tool, it will create a `CATSchema.json` file which are the guidelines that are to be followed when creating the config.  
+The contents of the CATSchema can also be found at the bottom of this wiki page.
+
+## Template
 To get an empty template, you can copy the following:  
 ```
 {
@@ -11,7 +15,7 @@ To get an empty template, you can copy the following:
    "plugins": []
 }
 ```
-
+## Example
 An example for an implemented config could be:  
 ```
 {
@@ -71,7 +75,7 @@ An example for an implemented config could be:
     ]
 }
 ```
-
+## CATSchema
 Make sure to follow this Json Schema to be able to run the analyzer:
 
 ```
