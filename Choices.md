@@ -3,10 +3,10 @@
 TODO waarom runnen op pipeline ipv backend
 
 ## Trigger
-Resaarch of all possible triggers: Webhook, CI/CD pipeline, ...  
+Research of all possible triggers: Webhook, CI/CD pipeline, ...  
 - Webhook not possible for private repositories = deal breaker, => no value for Info Support.  
-- setup CI/CD pipeline (in github => use github actions)  
-    - Custom github action => easier setup for github end-user.  
+- setup CI/CD pipeline (in Github => use Github actions)  
+    - Custom Github action => easier setup for Github end-user.  
 
 ## How to use tool after trigger?
 ### Run locally or deployed in the backend service?
@@ -28,7 +28,7 @@ Resaarch of all possible triggers: Webhook, CI/CD pipeline, ...
     - Powerful compiler
     - Ready-made API
         - Diagnostic, Syntax Kinds, ...
-    - Easy to do efficient analysis by utilising initialize method of DiagnosticAnalyzers 
+    - Easy to do efficient analysis by utilising initialise method of DiagnosticAnalyzers 
     - Lots of sources of inspiration from existing Roslyn Analyzers
         - Possibility of easily incorporating these as plugins
 - cons
