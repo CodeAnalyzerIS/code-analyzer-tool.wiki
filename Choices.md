@@ -1,30 +1,31 @@
 # Why certain choices where made
 
 TODO waarom runnen op pipeline ipv backend
+
 ## Trigger
-Onderzoek naar alle triggers: Webhook, CI/CD pipeline, ...  
-- Webhook niet mogelijk voor private repositories = deal breaker, want geen value voor Info Support.  
-- CI/CD pipeline opzetten (in github = github actions)  
-- Custom github action = gemakkelijker opzetten als eindgebruiker in github.  
+Resaarch of all possible triggers: Webhook, CI/CD pipeline, ...  
+- Webhook not possible for private repositories = deal breaker, => no value for Info Support.  
+- setup CI/CD pipeline (in github => use github actions)  
+    - Custom github action => easier setup for github end-user.  
 
 ## Hoe tool gebruiken na trigger?
 ### Lokaal runnen of op service runnen?
 Gaan we tool lokaal runnen of op de service runnen?  
-- Op service tool runnen  
-    - Hoe te analyseren code daar krijgen?  
-    - Terug clone probleem of zip sturen  
-    - Grote zips niet goed  
+- Run in deployed backend service  
+    - How do we get the source code to analyze sent to the tool?  
+        - either sending zips containing all of the code or using git clone (which doesn't work for private repos)  
+        - zips would contain a lot of data and be possibly a hundred MB or more => not good
 
-- Lokaal runnen (zoals Sonarqube)  
-    - Tool binnen halen en runnen in pipeline  
-    - Data versturen naar service via API  
+- Run locally in pipeline (like SonarQube)  
+    - Download tool during CI/ CD and run it in the pipeline  
+    - Transfer data to service through API call  
 
 ## Analyzer
 
 ### Make use of Roslyn
 
 - pros
-    - Powerfull compiler
+    - Powerful compiler
     - Ready-made API
         - Diagnostic, Syntax Kinds, ...
     - Easy to do efficient analysis by utilising initialize method of DiagnosticAnalyzers 
