@@ -61,19 +61,13 @@ An example for an implemented config could be:
            "ruleName": "BraceAnalyzer",
            "enabled": true,
            "severity": "Info",
-           "options": {
-	        "key1": "value1",
-		"key2": "value2"
-                (note that it's always "string": "string" even if it is a boolean, int, ...)
-           }
+           "options": {}
          },
          {
            "ruleName": "NoAssertion",
            "enabled": true,
            "severity": "Error",
-           "options": {
-	        
-           }
+           "option": {}
           },
 	  {
            "ruleName": "NamespaceCheck",
