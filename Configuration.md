@@ -5,6 +5,36 @@ This config is written in Json and you can configure your code analyzer followin
 When you run the tool, it will create a `CATSchema.json` file which are the guidelines that are to be followed when creating the config.  
 The contents of the CATSchema can also be found at the bottom of this wiki page.
 
+## Configuration properties
+
+### Global configuration properties
+
+| Configuration property | Explanation |
+|---------------------- | ----------- |
+| apiUrl | URL of the domain of the set up Code Analyzer Service API.  |
+| pluginsPath | Relative path (starting from the repository root) |
+| builtInPlugins | List of PluginConfig's: Contains configuration for every built-in plugin, see Plugin configuration properties below for more details. |
+| plugins | List of PluginConfig's: Contains configuration for every (external/ custom) plugin, see Plugin configuration properties below for more details. |
+
+### Plugin configuration properties
+
+| Configuration property | Explanation |
+|---------------------- | ----------- |
+| pluginName | Name of the Plugin. |
+| folderName | Name of the directory where the plugin assemblies shall be stored. (Relative path starting from "pluginsPath" described above) |
+| enabled | On/ off switch for Plugin. true => ON, false => OFF |
+| rules | List of RuleConfig's: Contains configuration for every rule of the Plugin, see Rule configuration properties below for more details. |
+
+
+### Rule configuration properties
+
+| Configuration property | Explanation |
+|---------------------- | ----------- |
+| ruleName | Name of the Rule. |
+| enabled | On/ off switch for Rule. true => ON, false => OFF |
+| severity | Severity of the rule, MUST be one of these values: "Info" or "Warning" or "Error". |
+| options | Dictionary where both key AND value must be of type 'String'. Contains extra config options that the specific rule can use during analysis. |
+
 ## Template
 To get an empty template, you can copy the following:  
 ```
