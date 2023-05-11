@@ -47,3 +47,6 @@ Eerst dachten we NuGet packages te kunnen gebruiken als plugin systeem
 
 Conclusie: Not viable
 
+## CAS inside main repo or separate?
+=> inside main repo because we want to keep all the versions consistent among the projects.
+
