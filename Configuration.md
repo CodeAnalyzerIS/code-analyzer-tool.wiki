@@ -58,21 +58,21 @@ An example for an implemented config could be:
       "enabled": true,
       "rules": [
 	 {
-           "ruleName": "BraceAnalyzer",
+           "ruleName": "RequireBracesInBlock",
            "enabled": true,
            "severity": "Info",
            "options": {}
          },
          {
-           "ruleName": "NoAssertion",
+           "ruleName": "TestWithoutAssertion",
            "enabled": true,
-           "severity": "Error",
+           "severity": "Warning",
            "option": {}
           },
 	  {
-           "ruleName": "NamespaceCheck",
+           "ruleName": "NamespaceContains",
            "enabled": true,
-           "severity": "Error",
+           "severity": "Info",
            "options": {
 		"namespace": "com.infosupport"
            }
@@ -90,9 +90,8 @@ An example for an implemented config could be:
          {
            "ruleName": "ReadmeRule",
            "enabled": true,
-           "severity": "Info",
-           "options": {
-           }
+           "severity": "Error",
+           "options": {}
          }
       ]
     }
