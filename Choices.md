@@ -8,9 +8,9 @@ Resaarch of all possible triggers: Webhook, CI/CD pipeline, ...
 - setup CI/CD pipeline (in github => use github actions)  
     - Custom github action => easier setup for github end-user.  
 
-## Hoe tool gebruiken na trigger?
-### Lokaal runnen of op service runnen?
-Gaan we tool lokaal runnen of op de service runnen?  
+## How to use tool after trigger?
+### Run locally or deployed in the backend service?
+ 
 - Run in deployed backend service  
     - How do we get the source code to analyze sent to the tool?  
         - either sending zips containing all of the code or using git clone (which doesn't work for private repos)  
