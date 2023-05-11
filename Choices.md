@@ -1,4 +1,4 @@
-# Waarom bepaalde keuzes?
+# Why certain choices where made
 
 TODO waarom runnen op pipeline ipv backend
 ## Trigger
@@ -34,18 +34,18 @@ Gaan we tool lokaal runnen of op de service runnen?
     - Sterk gekoppeld aan C#/ Visual Basic
         - Architectuur kan zo gemaakt worden dat non-Roslyn analyse mogelijk is, maar dan is daar geen framework voor voorzien
 
-## Plugin systeem
+## Plugin system
 ### NuGet
-Eerst dachten we NuGet packages te kunnen gebruiken als plugin systeem
-- idee:
-    - Ready-made oplossing
-    - Bestaande Roslyn Analysers als NuGet packages kunnen inladen
+At first we thought we could use NuGet packages as a plugin system
+- reason for idea:
+    - Ready-made solution
+    - We thought we could import existing Roslyn Analysers as NuGet packages and utilise them for analysis
 - problemen:
-    - Plugins at runtime inladen gaat niet
-    - Bestaande NuGet package Roslyn Analysers zijn niet ge-exposed dus enkel met reflectie mogelijk wat zijn eigen problemen meebrengt
-    - Versie conflicten met bestaande Roslyn Analysers  
+    - You cannot load in plugins at runtime this way, adding plugins would mean changing source code
+    - "Using existing NuGet package Roslyn Analysers to utilise for analysis" turns out it doesn't work that way: Nothing is exposed to call inside main application and calling them through reflection is possible but brings about its own problems
+    - Version conflicts with existing Roslyn Analyzer Nuget packages
 
-Conclusie: Not viable
+=> Conclusion: Not viable
 
 ## CAS inside main repo or separate?
 => inside main repo because we want to keep all the versions consistent among the projects.
