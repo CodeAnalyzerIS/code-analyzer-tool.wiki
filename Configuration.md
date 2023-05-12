@@ -60,14 +60,12 @@ An example for an implemented config could be:
 	 {
            "ruleName": "RequireBracesInBlock",
            "enabled": true,
-           "severity": "Info",
-           "options": {}
+           "severity": "Info"
          },
          {
            "ruleName": "TestWithoutAssertion",
            "enabled": true,
-           "severity": "Warning",
-           "option": {}
+           "severity": "Warning"
           },
 	  {
            "ruleName": "NamespaceContains",
@@ -90,8 +88,7 @@ An example for an implemented config could be:
          {
            "ruleName": "ReadmeRule",
            "enabled": true,
-           "severity": "Error",
-           "options": {}
+           "severity": "Error"
          }
       ]
     }
