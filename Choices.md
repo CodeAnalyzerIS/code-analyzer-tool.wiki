@@ -1,6 +1,4 @@
-# Why certain choices where made
-
-TODO waarom runnen op pipeline ipv backend
+# Why certain choices were made
 
 ## Trigger
 Research of all possible triggers: Webhook, CI/CD pipeline, ...  
