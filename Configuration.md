@@ -22,6 +22,7 @@ The contents of the CATSchema can also be found at the bottom of this wiki page.
 |---------------------- | ----------- |
 | pluginName | Name of the Plugin. |
 | folderName | Name of the directory where the plugin assemblies shall be stored. (Relative path starting from "pluginsPath" described above) |
+| assemblyName (OPTIONAL)|  Name of the main .dll file of the Plugin (file extension INCLUDED). **This determines whether the plugin is external or built-in**, thus External plugins REQUIRE a AssemblyName and built-in pugins DISALLOW it. |
 | enabled | On/ off switch for Plugin. true => ON, false => OFF |
 | rules | List of RuleConfig's: Contains configuration for every rule of the Plugin, see Rule configuration properties below for more details. |
 
@@ -33,7 +34,7 @@ The contents of the CATSchema can also be found at the bottom of this wiki page.
 | ruleName | Name of the Rule. |
 | enabled | On/ off switch for Rule. true => ON, false => OFF |
 | severity | Severity of the rule, MUST be one of these values: "Info" or "Warning" or "Error". |
-| options | Dictionary where both key AND value must be of type 'String'. Contains extra config options that the specific rule can use during analysis. |
+| options (OPTIONAL) | Dictionary where both key AND value must be of type 'String'. Contains extra config options that the specific rule can use during analysis. |
 
 ## Template
 To get an empty template, you can copy the following:  
@@ -51,8 +52,21 @@ An example for an implemented config could be:
 {
    "apiUrl": "www.google.com",
    "pluginsPath": "CAT/",
-   "builtInPlugins": [
+   "plugins": [
     {
+      "pluginName": "ReadMe",
+      "folderName": "readme",
+      "assemblyName": "ReadmePlugin.dll",
+      "enabled": true,
+      "rules": [
+         {
+           "ruleName": "ReadmeRule",
+           "enabled": true,
+           "severity": "Error"
+         }
+      ]
+    },
+	{
       "pluginName": "Roslyn",
       "folderName": "Roslyn",
       "enabled": true,
@@ -72,24 +86,9 @@ An example for an implemented config could be:
            "enabled": true,
            "severity": "Info",
            "options": {
-		"namespace": "com.infosupport"
+				"namespace": "com.infosupport"
            }
           }
-      ]
-    }
-   ],
-   "plugins": [
-    {
-      "pluginName": "ReadMe",
-      "folderName": "readme",
-      "assemblyName": "ReadmePlugin.dll",
-      "enabled": false,
-      "rules": [
-         {
-           "ruleName": "ReadmeRule",
-           "enabled": true,
-           "severity": "Error"
-         }
       ]
     }
     ]
