@@ -13,8 +13,7 @@ The contents of the CATSchema can also be found at the bottom of this wiki page.
 |---------------------- | ----------- |
 | apiUrl | URL of the domain of the set up Code Analyzer Service API.  |
 | pluginsPath | Relative path (starting from the repository root) |
-| builtInPlugins | List of PluginConfig's: Contains configuration for every built-in plugin, see Plugin configuration properties below for more details. |
-| plugins | List of PluginConfig's: Contains configuration for every (external/ custom) plugin, see Plugin configuration properties below for more details. |
+| plugins | List of PluginConfig's: Contains configuration for every (built-in OR external) plugin, see Plugin configuration properties below for more details. |
 
 ### Plugin configuration properties
 
