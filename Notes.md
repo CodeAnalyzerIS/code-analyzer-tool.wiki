@@ -1,5 +1,7 @@
 ## Enabled/ Disabled afdwingen in RuleLoader ipv .editorconfig or AdditionalText  !IMPORTANT!
 
+research autofac voor automatisch injecteren van externe plugins
+
 research temporal table for backend and IOptinos or ICOnfiguration for config
 
 Focus/ selling point tegenover SonarQube: laagdrempelig, easy to configure, user-friendly.
