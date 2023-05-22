@@ -39,9 +39,9 @@ The contents of the CATSchema can also be found at the bottom of this wiki page.
 To get an empty template, you can copy the following:  
 ```
 {
+   "projectName": "",
    "apiUrl": "",
    "pluginsPath": "", (always relative to the root repository)
-   "builtInPlugins" : [],
    "plugins": []
 }
 ```
@@ -49,6 +49,7 @@ To get an empty template, you can copy the following:
 An example for an implemented config could be:  
 ```
 {
+   "projectName": "ExampleProjectName",
    "apiUrl": "www.google.com",
    "pluginsPath": "CAT/",
    "plugins": [
