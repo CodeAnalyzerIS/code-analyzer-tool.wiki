@@ -86,7 +86,7 @@ An example for an implemented config could be:
            "enabled": true,
            "severity": "Info",
            "options": {
-				"namespace": "com.infosupport"
+	       "namespace": "com.infosupport"
            }
           }
       ]
