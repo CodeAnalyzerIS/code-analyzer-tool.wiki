@@ -171,24 +171,20 @@ Make sure to follow this Json Schema to be able to run the analyzer:
       "required": [
         "ruleName",
         "enabled",
-        "severity",
-        "options"
+        "severity"
       ]
     }
   },
   "type": "object",
   "properties": {
+    "projectName": {
+      "type": "string"
+    },
     "apiUrl": {
       "type": "string"
     },
     "pluginsPath": {
       "type": "string"
-    },
-    "builtInPlugins": {
-      "type": "array",
-      "items": {
-        "$ref": "#/definitions/PluginConfig"
-      }
     },
     "plugins": {
       "type": "array",
@@ -198,9 +194,9 @@ Make sure to follow this Json Schema to be able to run the analyzer:
     }
   },
   "required": [
+    "projectName",
     "apiUrl",
     "pluginsPath",
-    "builtInPlugins",
     "plugins"
   ]
 }
