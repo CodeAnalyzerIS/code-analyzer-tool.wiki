@@ -15,7 +15,9 @@ To get an empty template, you can copy the following:
   "repoUrl": "",
   "failSeverityThreshold": "",
   "plugins": []
-}```
+}
+```
+
 ## Example
 An example for an implemented config could be:  
 ```json
