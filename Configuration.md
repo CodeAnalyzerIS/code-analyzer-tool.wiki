@@ -9,59 +9,59 @@ The contents of the CATSchema can also be found at the bottom of this wiki page.
 To get an empty template, you can copy the following:  
 ```json
 {
-   "projectName": "",
-   "apiUrl": "",
-   "pluginsPath": "",
-   "plugins": []
-}
-```
+  "projectName": "",
+  "pluginsPath": "",
+  "apiUrl": "",
+  "repoUrl": "",
+  "failSeverityThreshold": "",
+  "plugins": []
+}```
 ## Example
 An example for an implemented config could be:  
 ```json
 {
-   "projectName": "ExampleProjectName",
-   "apiUrl": "www.google.com",
-   "pluginsPath": "CAT/",
-   "plugins": [
+  "projectName": "Blazor-CRUD-webapp",
+  "pluginsPath": "CAT/",
+  "apiUrl": "code-analyzer-service.azurewebsites.net",
+  "repoUrl": "https://github.com/Mmicko8/Blazor-CRUD-webapp",
+  "failSeverityThreshold": "Error",
+  "plugins": [
     {
-      "pluginName": "ReadMe",
-      "folderName": "readme",
-      "assemblyName": "ReadmePlugin.dll",
-      "enabled": true,
-      "rules": [
-         {
-           "ruleName": "ReadmeRule",
-           "enabled": true,
-           "severity": "Error"
-         }
-      ]
-    },
-	{
       "pluginName": "Roslyn",
       "folderName": "Roslyn",
       "enabled": true,
       "rules": [
-	 {
-           "ruleName": "RequireBracesInBlock",
-           "enabled": true,
-           "severity": "Info"
-         },
-         {
-           "ruleName": "TestWithoutAssertion",
-           "enabled": true,
-           "severity": "Warning"
-          },
-	  {
-           "ruleName": "NamespaceContains",
-           "enabled": true,
-           "severity": "Info",
-           "options": {
-	       "namespace": "com.infosupport"
-           }
+        {
+          "ruleName": "RequireBracesInBlock",
+          "enabled": true,
+          "severity": "Info"
+        },
+        {
+          "ruleName": "TestWithoutAssertion",
+          "enabled": true,
+          "severity": "Warning"
+        },
+        {
+          "ruleName": "NamespaceContains",
+          "enabled": true,
+          "severity": "Info",
+          "options": {
+            "namespace": "com.infosupport"
           }
+        },
+        {
+          "ruleName": "UnnecessaryTypeCast",
+          "enabled": true,
+          "severity": "Warning"
+        },
+        {
+          "ruleName": "MakeLocalVariableConstant",
+          "enabled": true,
+          "severity": "Warning"
+        }
       ]
     }
-    ]
+  ]
 }
 ```
 
