@@ -10,7 +10,7 @@ For integration with github actions:
 1. You can use the following github action to install and run the tool: Code Analyzer Tool Action  
 https://github.com/marketplace/actions/code-analyzer-tool-action  
 Example usage in a workflow:  
-```
+```yaml
 name: Analyse the code
 on: [push]
         
