@@ -1,16 +1,13 @@
-## Installation
+# Getting started
 
+## Installation
 To install the code analyzer tool, follow these steps:  
 _Latest package version_  [![NuGet](https://img.shields.io/nuget/v/CodeAnalyzerTool.svg?label=nuget&color=blue&logo=nuget)](https://www.nuget.org/packages/CodeAnalyzerTool/)
-  
-For local usage:  
-1. Download the dotnet tool from nuget.org: `dotnet tool install --global CodeAnalyzerTool`  
-	To install it in a different way, you can find the steps on the nuget.org page: https://www.nuget.org/packages/CodeAnalyzerTool  
-  
-For integration with github actions:  
-1. You can use the following github action to install and run the tool: Code Analyzer Tool Action  
-https://github.com/marketplace/actions/code-analyzer-tool-action  
-Example usage in a workflow:  
+
+### Integration with Github Actions
+To integrate the Code Analyzer Tool into your GitHub Actions workflows, you can use the [Code Analyzer Tool Action](https://github.com/marketplace/actions/code-analyzer-tool-action) available on the GitHub Marketplace.
+
+Example usage in a workflow:
 ```yaml
 name: Analyse the code
 on: [push]
@@ -24,6 +21,17 @@ jobs:
             - name: Run Code Analyzer Tool
               uses: CodeAnalyzerIS/code-analyzer-tool-action@v2.0.0
 ```
+
+### Local Usage
+To install the Code Analyzer Tool locally, follow these steps:
+
+Download the dotnet tool from NuGet by running the following command:
+
+```bash
+dotnet tool install --global CodeAnalyzerTool
+```
+For alternative installation methods, refer to the [NuGet page](https://www.nuget.org/packages/CodeAnalyzerTool).
+
 After running the tool you can check the results in the terminal or you can set-up the Code Analyzer Service which will provide the results in a webinterface  
 https://github.com/CodeAnalyzerIS/code-analyzer-service
 
