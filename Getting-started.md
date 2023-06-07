@@ -1,6 +1,7 @@
 ## Installation
 
 To install the code analyzer tool, follow these steps:  
+_Latest package version_  [![NuGet](https://img.shields.io/nuget/v/CodeAnalyzerTool.svg?label=nuget&color=blue&logo=nuget)](https://www.nuget.org/packages/CodeAnalyzerTool/)
   
 For local usage:  
 1. Download the dotnet tool from nuget.org: `dotnet tool install --global CodeAnalyzerTool`  
