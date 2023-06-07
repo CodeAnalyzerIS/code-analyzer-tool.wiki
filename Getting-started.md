@@ -32,8 +32,20 @@ dotnet tool install --global CodeAnalyzerTool
 ```
 For alternative installation methods, refer to the [NuGet page](https://www.nuget.org/packages/CodeAnalyzerTool).
 
-After running the tool you can check the results in the terminal or you can set-up the Code Analyzer Service which will provide the results in a webinterface  
-https://github.com/CodeAnalyzerIS/code-analyzer-service
+### Code Analyzer Service
+After running the tool, you can view the results in the terminal. Additionally, you can set up the Code Analyzer Service to access the results through a web interface.
+
+To do this, you can follow these steps:
+1. Pull the docker image from either the github container registry:
+```bash
+docker pull ghcr.io/codeanalyzeris/code-analyzer-service:0.0.27
+```
+Or from dockerhub:
+```bash
+docker pull alexanderwuytsis/code-analyzer-service:0.0.27
+```
+
+
 
 ## Usage
 
