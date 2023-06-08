@@ -47,21 +47,84 @@ Or from dockerhub:
 docker pull alexanderwuytsis/code-analyzer-service:0.0.27
 ```
 
+2. Deploy the Docker image according to your preferred deployment method. You can choose to run it locally, on a server, or on a cloud platform.  
 
+3. Access the Code Analyzer Service web interface through the deployed URL or IP address.  
 
-## Usage
+4. Explore the web interface to view the results of the code analysis performed by the tool.  
 
-The most common usage will be running the tool in the pipeline in combination with a hosted Code Analyzer Service 
-   
-The tool requires a config file which should be placed in the root of the repository (or directory) that will be analysed  
-Explanation to set-up the config file can be found in the wiki: https://github.com/CodeAnalyzerIS/code-analyzer-tool/wiki/Configuration
+By following these steps, you can deploy and access the Code Analyzer Service to conveniently analyze and visualize your code quality results.
 
-## Example for Custom plugins
+## Configuration
+The Code Analyzer Tool requires a configuration file to specify the settings and rules for the analysis. To set up the configuration file, follow these steps:
 
-In this repository you can find an example for a custom plugin and the installation steps:  
-https://github.com/CodeAnalyzerIS/custom-plugin-example
+1. Create a new file in the root of your code repository or project directory. You can either manually create a file called `CATConfig.json`, or use the following command to generate a template:
+```bash
+code-analyzer-tool --init
+```
+The command will provide you with a template and automatically implement the [CATSchema](https://github.com/CodeAnalyzerIS/code-analyzer-tool/blob/main/CATSchema.json), which helps with autocomplete during configuration creation.
 
-## Example for Custom Roslyn rule
+2. Open the CATConfig.json file in your preferred IDE ([CATSchema](https://github.com/CodeAnalyzerIS/code-analyzer-tool/blob/main/CATSchema.json) can help you with autocomplete) or in a text editor.
 
-This repository contains an example for a custom rule that can be added to the Roslyn Plugin which is built-in in the tool:  
-https://github.com/CodeAnalyzerIS/custom-roslyn-rule-example
+3. Define the configuration settings based on your requirements. Here is an example configuration: 
+```json
+{
+  "projectName": "Blazor-CRUD-webapp",
+  "pluginsPath": "CAT/",
+  "apiUrl": "code-analyzer-service.azurewebsites.net",
+  "repoUrl": "https://github.com/Mmicko8/Blazor-CRUD-webapp",
+  "failSeverityThreshold": "Error",
+  "plugins": [
+    {
+      "pluginName": "Roslyn",
+      "folderName": "Roslyn",
+      "enabled": true,
+      "rules": [
+        {
+          "ruleName": "RequireBracesInBlock",
+          "enabled": true,
+          "severity": "Info"
+        },
+        {
+          "ruleName": "TestWithoutAssertion",
+          "enabled": true,
+          "severity": "Warning"
+        },
+        {
+          "ruleName": "NamespaceContains",
+          "enabled": true,
+          "severity": "Info",
+          "options": {
+            "namespace": "com.infosupport"
+          }
+        },
+        {
+          "ruleName": "UnnecessaryTypeCast",
+          "enabled": true,
+          "severity": "Warning"
+        },
+        {
+          "ruleName": "MakeLocalVariableConstant",
+          "enabled": true,
+          "severity": "Warning"
+        }
+      ]
+    }
+  ]
+}
+``` 
+Customize the `projectName`, `pluginsPath`, `apiUrl`, `repoUrl`, `failSeverityThreshold`, and other properties according to your project's specifications.
+
+4. Save the `CATConfig.json` file.
+
+The configuration file allows you to customize the rules and settings used by the Code Analyzer Tool. Modify the configuration file as needed to suit your specific code analysis requirements.
+
+Note: For detailed documentation on available configuration options and rule definitions, please refer to the [wiki](https://github.com/CodeAnalyzerIS/code-analyzer-tool/wiki/Configuration) page.
+
+## Custom Plugins
+
+If you're interested in creating custom plugins, you can refer to the [Custom Plugin Example repository](https://github.com/CodeAnalyzerIS/custom-plugin-example) for an example implementation and installation steps. This repository provides a guide and code samples to help you get started with creating your own plugins for the Code Analyzer Tool.
+
+## Custom Roslyn Rule
+
+To add custom Roslyn rules to the tool, check out the [Custom Roslyn Rule Example repository](https://github.com/CodeAnalyzerIS/custom-roslyn-rule-example) for an example rule that can be integrated with the built-in Roslyn Plugin. This repository demonstrates how to create a custom rule using the Roslyn analyzer framework and integrate it into the Code Analyzer Tool.
