@@ -2,7 +2,9 @@
 
 ## Installation
 To install the code analyzer tool, follow these steps:  
-_Latest package version_  [![NuGet](https://img.shields.io/nuget/v/CodeAnalyzerTool.svg?label=nuget&color=blue&logo=nuget)](https://www.nuget.org/packages/CodeAnalyzerTool/)
+_Latest versions_  [![NuGet](https://img.shields.io/nuget/v/CodeAnalyzerTool.svg?label=nuget&color=blue&logo=nuget)](https://www.nuget.org/packages/CodeAnalyzerTool/)
+[![dockerhub](https://img.shields.io/docker/v/alexanderwuytsis/code-analyzer-service.svg?label=docker&color=blue&logo=docker)](https://hub.docker.com/repository/docker/alexanderwuytsis/code-analyzer-service/general)
+[![Github Container Registry](https://img.shields.io/docker/v/alexanderwuytsis/code-analyzer-service.svg?label=github-image&color=blue&logo=docker)](https://github.com/CodeAnalyzerIS/code-analyzer-tool/pkgs/container/code-analyzer-service)
 
 ### Integration with Github Actions
 To integrate the Code Analyzer Tool into your GitHub Actions workflows, you can use the [Code Analyzer Tool Action](https://github.com/marketplace/actions/code-analyzer-tool-action) available on the GitHub Marketplace.
