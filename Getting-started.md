@@ -2,7 +2,7 @@
 
 ## Installation
 _Latest versions_  [![NuGet](https://img.shields.io/nuget/v/CodeAnalyzerTool.svg?label=nuget&color=blue&logo=nuget)](https://www.nuget.org/packages/CodeAnalyzerTool/)
-[![dockerhub](https://img.shields.io/docker/v/alexanderwuytsis/code-analyzer-service.svg?label=docker&color=blue&logo=docker)](https://hub.docker.com/repository/docker/alexanderwuytsis/code-analyzer-service/general)
+[![dockerhub](https://img.shields.io/docker/v/alexanderwuytsis/code-analyzer-service.svg?label=dockerhub-image&color=blue&logo=docker)](https://hub.docker.com/repository/docker/alexanderwuytsis/code-analyzer-service/general)
 [![Github Container Registry](https://img.shields.io/docker/v/alexanderwuytsis/code-analyzer-service.svg?label=github-image&color=blue&logo=docker)](https://github.com/CodeAnalyzerIS/code-analyzer-tool/pkgs/container/code-analyzer-service)
 
 There are two ways to install the Code Analyzer Tool, depending on your requirements. Choose the method that best suits your needs:
