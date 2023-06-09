@@ -7,11 +7,74 @@ _Latest versions_  [![NuGet](https://img.shields.io/nuget/v/CodeAnalyzerTool.svg
 
 There are two ways to install the Code Analyzer Tool, depending on your requirements. Choose the method that best suits your needs:
 
-Integration with GitHub Actions: If you want to incorporate the Code Analyzer Tool into your GitHub Actions workflows, you can use the [Code Analyzer Tool Action](https://github.com/marketplace/actions/code-analyzer-tool-action) available on the GitHub Marketplace. This method allows you to seamlessly integrate the tool into your CI/CD pipelines.
+1. **Integration with GitHub Actions**: If you want to incorporate the Code Analyzer Tool into your GitHub Actions workflows, you can use the [Code Analyzer Tool Action](https://github.com/marketplace/actions/code-analyzer-tool-action) available on the GitHub Marketplace. This method allows you to seamlessly integrate the tool into your CI/CD pipelines.
 
-Usage without Github Actions: If you prefer to run the Code Analyzer Tool directly from the command line on your local development machine, you can install it as a dotnet tool from NuGet. This method enables you to analyze your code locally, providing insights and recommendations based on the configured rules.
+2. **Usage without Github Actions**: If you prefer to run the Code Analyzer Tool directly from the command line on your local development machine, you can install it as a dotnet tool from NuGet. This method enables you to analyze your code locally, providing insights and recommendations based on the configured rules.
 
 Follow the instructions below for each installation method to get started with the Code Analyzer Tool. Choose the one that aligns with your desired usage.
+
+<table>
+<tr>
+<th> Integration with Github Actions </th> <th> Usage without Github Actions </th>
+</tr>
+<tr>
+<td> 
+
+To integrate the Code Analyzer Tool into your GitHub Actions workflows, you can use the [Code Analyzer Tool Action](https://github.com/marketplace/actions/code-analyzer-tool-action) available on the GitHub Marketplace. 
+
+</td>
+<td>
+Download the dotnet tool from NuGet by running the following command:
+
+```bash
+dotnet tool install --global CodeAnalyzerTool
+```
+
+This command will install the Code Analyzer Tool globally on your machine, making it accessible from any directory.
+</td>
+</tr>
+<tr>
+<td>
+
+Example usage in a workflow:
+```yaml
+name: Analyse the code
+on: [push]
+        
+jobs:
+    run-code-analyzer-tool:
+        runs-on: ubuntu-latest
+        steps:
+            - name: Checkout the code
+              uses: actions/checkout@v3.5.2
+            - name: Run Code Analyzer Tool
+              uses: CodeAnalyzerIS/code-analyzer-tool-action@v2.0.0
+```
+
+</td>
+<td>
+Once the installation is complete, you can run the tool by executing the following command:
+
+```bash
+code-analyzer-tool
+```
+
+The tool will analyze the code in the current directory or the specified project directory, providing insights and recommendations based on the configured rules.
+</td>
+</tr>
+<tr>
+<td>
+The Code Analyzer Tool Action will now be executed as part of your GitHub Actions workflow, providing code analysis insights and recommendations.
+Utilizing the Code Analyzer Tool within your GitHub Actions workflows helps automate code analysis processes and ensure code quality throughout your development pipeline.
+</td>
+<td>
+Using the Code Analyzer Tool locally through the command line gives you the flexibility to analyze your code whenever needed, making it convenient for individual developers and local code analysis workflows.
+
+For alternative installation methods, refer to the [NuGet page](https://www.nuget.org/packages/CodeAnalyzerTool).
+
+</td>
+</tr>
+</table>
 
 ### Integration with Github Actions
 To integrate the Code Analyzer Tool into your GitHub Actions workflows, you can use the [Code Analyzer Tool Action](https://github.com/marketplace/actions/code-analyzer-tool-action) available on the GitHub Marketplace.
