@@ -64,7 +64,13 @@ The main reason for using a single container is simplicity. The key advantage is
 
 
 ## Decision Rationale
+After evaluating the advantages and disadvantages of both options, the decision is to use a single container for the Code Analyzer Service, containing both the frontend and backend components.
 
+The main factor influencing this decision is simplicity. By having a single container, the communication between the frontend and backend remains straightforward. The frontend can be served as a static file by the backend since it is a Single Page Application, eliminating the need for complex networking and communication mechanisms between separate containers.
+
+To improve the user-friendliness of our tool the use of a single container is also the better choice since the frontend and backend are always compatible with each other as they are on the same version.
+
+While using separate containers would provide modularity, scalability, and isolation benefits, it would also introduce complexities in container orchestration, networking, and communication. These complexities are not worth the effort in our small-scale application.
 
 
 ## Consequences
