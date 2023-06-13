@@ -74,3 +74,4 @@ While using separate containers would provide modularity, scalability, and isola
 
 
 ## Consequences
+We acknowledge that this decision to use a single container for the Code Analyzer Service has significant consequences, the main disadvantage being that you're able to scale the two independently. However, the advantages a single container offers through simplicity outweigh these disadvantages in our small-scale application.
