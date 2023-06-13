@@ -21,7 +21,10 @@ We have chosen option 2 of running it locally as a .NET tool, because of the con
 ## Consequences
 By choosing this option we acknowledge that the biggest chunk of processing will occur locally instead of on the deployed backend. A consequence of this is that the scalability of the application is reduced. This is not ideal; however, we think the advantages more than make up for this shortcoming. 
 
+
 # ADR: Choosing a trigger
+
+## Context
 
 The Code Analyzer Tool requires a way to automatically trigger the analysis, because manually pushing a button every time you've made a change is tedious and not very user-friendly. We have identified two user-friendly ways to do this: webhooks and the CI/CD Pipeline.
 
@@ -41,3 +44,27 @@ After careful consideration, we have decided to choose Option 2: CI/CD as the tr
 
 ## Consequences
 By selecting CI/CD as the trigger for the C.A.T. , we acknowledge that it may deter potential users who are unfamiliar with CI/CD pipelines or are hesitant to adopt them. Setting up and configuring pipelines can be perceived as complex and may require a learning curve for those inexperienced with this technology. Consequently, some users who prefer a simpler and more straightforward setup may be less inclined to try the Code Analyzer Tool. However, we believe that selecting the CI/ CD pipeline as the trigger along with local execution of the C.A.T. allows us to make a higher quality product, thus earn us more potential users than the small reduction in user-friendliness will cost us.
+
+
+# ADR: Single or separate Docker containers for frontend and backend deployment?
+
+## Context
+
+To allow for easy deployment we provide a Docker image for the Code Analyzer Service. The C.A.S. has a backend-, and a frontend component. The question is whether it's better to have separate containers for the backend and fronted or if they should be contained within a single container.
+
+### Option 1: Separate containers
+
+By separating the front end and back end into different containers, you can scale each component independently based on the demand. This modularity allows you to allocate resources efficiently, improving overall system performance and scalability. Another advantage is it provides a high level of isolation between the front end and back end. Each component runs in its own container with its dependencies, ensuring that issues in one component don't affect the other.
+    
+A clear disadvantage is that managing multiple containers adds complexity to the deployment and infrastructure management. You need to handle container orchestration, networking, etc. between the front end and back end containers.   
+Another issue is that communication between the front end and back end also becomes more complex when they are separated into different containers. Another thing to worry about is keeping both the frontend and backend containers on compatible versions.
+
+### Option 2: Single container
+The main reason for using a single container is simplicity. The key advantage is keeping communication between the two containers simple, with a single container the frontend can be served as a static file by the backend since it is a Single Page Application. Another advantage is that the backend and frontend are always compatible with each other as they're always on the same version. However, you lose out on being able to scale the two independently. 
+
+
+## Decision Rationale
+
+
+
+## Consequences
