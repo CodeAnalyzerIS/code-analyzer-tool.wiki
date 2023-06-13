@@ -21,26 +21,7 @@ We have chosen option 2 of running it locally as a .NET tool, because of the con
 ## Consequences
 By choosing this option we acknowledge that the biggest chunk of processing will occur locally instead of on the deployed backend. A consequence of this is that the scalability of the application is reduced. This is not ideal; however, we think the advantages more than make up for this shortcoming. 
 
-
-
-
-
-
-
-The Code Analyzer Tool
-
-Run locally or deployed in the backend service?
-Run in deployed backend service
-
-How do we get the source code to analyze sent to the tool?
-either sending zips containing all of the code or using git clone (which doesn't work for private repos)
-zips would contain a lot of data and be possibly a hundred MB or more => not good
-Run locally in pipeline (like SonarQube)
-
-Download tool during CI/ CD and run it in the pipeline
-Transfer data to service through API call
-
-
+# ADR: Choosing a trigger
 
 The Code Analyzer Tool requires a way to automatically trigger the analysis, because manually pushing a button every time you've made a change is tedious and not very user-friendly. We have identified two 
 
