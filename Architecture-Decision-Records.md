@@ -23,7 +23,24 @@ By choosing this option we acknowledge that the biggest chunk of processing will
 
 # ADR: Choosing a trigger
 
-The Code Analyzer Tool requires a way to automatically trigger the analysis, because manually pushing a button every time you've made a change is tedious and not very user-friendly. We have identified two 
+The Code Analyzer Tool requires a way to automatically trigger the analysis, because manually pushing a button every time you've made a change is tedious and not very user-friendly. We have identified two user-friendly ways to do this: webhooks and the CI/CD Pipeline.
+
+### Option 1: Webhooks
+
+An advantage of this method is that setting up a webhook in for example Github is incredibly simple and quick. 
+However, a clear disadvantage of making this choice is that it is only possible with the C.A.T. deployed on the backend service. It isn't very clear if it is even possible to use webhooks to send the target codebase over to the backend if the repository is private, which would be a major flaw.
+
+### Option 2: CI/ CD
+
+Using CI/ CD pipelines to trigger the C.A.T. is flexible since it isn't fully dependant on the choice of execution environment. This means that this option allows for both the C.A.T. deployed on the backend, as well as it being executed on the pipeline itself. This is a clear benefit since changing our choice mid-development for the execution environment would not make all the progress made for the trigger void.  
+A reason not to pick CI/ CD over webhooks would be user-friendliness, setting up a pipeline isn't nearly as simple a webhook, especially for inexperienced developers.
+
+## Decision Rationale
+
+*FILL HERE*
+
+## Consequences
+*FILL HERE*
 
 
 Research of all possible triggers: Webhook, CI/CD pipeline, ...  
