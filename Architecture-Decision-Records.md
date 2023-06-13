@@ -32,18 +32,12 @@ However, a clear disadvantage of making this choice is that it is only possible 
 
 ### Option 2: CI/ CD
 
-Using CI/ CD pipelines to trigger the C.A.T. is flexible since it isn't fully dependant on the choice of execution environment. This means that this option allows for both the C.A.T. deployed on the backend, as well as it being executed on the pipeline itself. This is a clear benefit since changing our choice mid-development for the execution environment would not make all the progress made for the trigger void.  
-A reason not to pick CI/ CD over webhooks would be user-friendliness, setting up a pipeline isn't nearly as simple a webhook, especially for inexperienced developers.
+Using CI/ CD pipelines to trigger the C.A.T. is flexible since it isn't fully dependant on the choice of execution environment. This means that this option allows for both the C.A.T. deployed on the backend, as well as it being executed on the pipeline itself. This is a clear benefit since changing our choice mid-development for the execution environment would not make all the progress made for the trigger void.   
+A reason not to pick CI/ CD over webhooks would be user-friendliness, setting up a pipeline isn't nearly as simple a webhook, especially for inexperienced developers. For Github user's specifically this might not be a big issue, since we could make a custom Github Action which would make setting up the pipeline a lot simpler.
 
 ## Decision Rationale
 
-*FILL HERE*
+After careful consideration, we have decided to choose Option 2: CI/CD as the trigger for the Code Analyzer Tool. This option allows for the C.A.T. to be triggered regardless of the execution environment chosen. Furthermore, it ensures that progress made on the trigger is not invalidated if the execution environment choice changes during the development process. Most importantly though, as explained in the ADR: 'Choosing where the Code Analyzer Tool executes' we have chosen to use local execution for the C.A.T., thus making this option the only possible choice anyway.
 
 ## Consequences
-*FILL HERE*
-
-
-Research of all possible triggers: Webhook, CI/CD pipeline, ...  
-- Webhook not possible for private repositories = deal breaker, => no value for Info Support.  
-- setup CI/CD pipeline (in Github => use Github actions)  
-    - Custom Github action => easier setup for Github end-user.  
+By selecting CI/CD as the trigger for the C.A.T. , we acknowledge that it may deter potential users who are unfamiliar with CI/CD pipelines or are hesitant to adopt them. Setting up and configuring pipelines can be perceived as complex and may require a learning curve for those inexperienced with this technology. Consequently, some users who prefer a simpler and more straightforward setup may be less inclined to try the Code Analyzer Tool. However, we believe that selecting the CI/ CD pipeline as the trigger along with local execution of the C.A.T. allows us to make a higher quality product, thus earn us more potential users than the small reduction in user-friendliness will cost us.
