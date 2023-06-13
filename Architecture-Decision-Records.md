@@ -14,7 +14,7 @@ A clear disadvantage is figuring out a way to access the entire target codebase.
 Running the Code Analyzer Tool as a local executable or a .NET tool provides convenience. The key advantage of this method is that the target codebase doesn't need to be transferred as it is available locally, thus can easily be accessed by the C.A.T. . It also allows developers to easily test it out as it can execute the directly on their local machines without the need to set anything up. Another advantage is the fact that it can technically be run offline; although, the analysis data would be lost this way as it can't be sent to the backend without an internet connection. The intended way to set up the C.A.T. with this option however, would be to integrate it into the CI/CD pipeline of your repositories.  
 A disadvantage of doing it this way is that the execution time is strongly dependant on the processing power of the local environment.
 
-## Decision Rational
+## Decision Rationale
 
 We have chosen option 2 of running it locally as a .NET tool, because of the convenience it offers regarding accessing the target codebase. Having to transfer the entire target repository codebase each time an analysis is triggered is a complete deal-breaker as it we be a significant performance bottleneck. Supporting private repositories is also an essential requirement, which would be made difficult had we selected option 1. The ability to run the tool locally was also a nice bonus as this made the development cycle simpler, because we could sort out any by debugging the tool directly.
 
