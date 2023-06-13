@@ -4,10 +4,12 @@
 In the development of the Code Analyzer Tool, an important decision needed to be made regarding the execution environment for the tool. The C.A.T. can either be executed in a deployed backend (server/ cloud), or it could be run locally where it has direct access to the target source files. Both options offer distinct advantages and considerations that need to be evaluated.
 
 ### Option 1: Server/Cloud Execution
-Deploying the Code Analyzer Tool on a server or in the cloud offers several benefits. It allows for centralized execution, enabling multiple users to access and utilize the analyzer concurrently. Additionally, server/cloud execution provides scalability and the ability to handle larger codebases efficiently. It also facilitates seamless integration with CI/CD pipelines, enabling automated analysis as part of the development workflow.
+An advantage of this method is that it would make implementing the trigger quite easy, since you could use webhooks (e.g. Github Webhooks). Additionally, server/cloud execution provides scalability.  
+A clear disadvantage is figuring out a way to access the entire target codebase. Because the C.A.T. requires all of the source files of the target repository to do its analysis you would need to somehow send over the entire codebase for each and every analysis, which would be terribly inefficiënt. Another drawback is that supporting private repositories would make it quite difficult as the C.A.T. wouldn't have access to the repository, and giving it access, while possible, seems like a bad idea considering security and user-friendliness.
 
 ### Option 2: Local/.NET Tool Execution
-Running the Code Analyzer Tool as a local executable or a .NET tool provides flexibility and convenience. It allows developers to easily test it out as it can execute the directly on their local machines without the need to set anything up. Another advantage is the fact that it can technically be run offline; although, the analysis data would be lost this way as it can't be sent to the backend without an internet connection. The intended way to set up the C.A.T. with this option however, would be to integrate it into the CI/CD pipeline of your repositories.
+Running the Code Analyzer Tool as a local executable or a .NET tool provides convenience. It allows developers to easily test it out as it can execute the directly on their local machines without the need to set anything up. Another advantage is the fact that it can technically be run offline; although, the analysis data would be lost this way as it can't be sent to the backend without an internet connection. The intended way to set up the C.A.T. with this option however, would be to integrate it into the CI/CD pipeline of your repositories.  
+A disadvantage of doing it this way is that the execution time is strongly dependant on the processing power of the local environment.
 
 
 
