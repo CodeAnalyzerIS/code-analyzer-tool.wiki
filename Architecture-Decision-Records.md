@@ -101,3 +101,25 @@ We have chosen to make use of Roslyn Analyzers for developing the C# plugin, bec
 
 ## Consequences
 Not making our own framework for analysis hurts the user-friendliness of creating your own plugin. As each plugin needs to implement its own way to create a syntax tree and semantic model to perform its static analysis. However, this option was simply not possible within the scope of our application/ internship.
+
+
+# ADR: Keeping the Code Analyzer Service and Code Analyzer Tool in the Same Repository
+
+## Context
+Currently, the Code Analyzer Service and Code Analyzer Tool reside in separate repositories. The Code Analyzer Service provides the backend functionality, while the Code Analyzer Tool is responsible for the frontend. However, the question arises whether it is beneficial to keep both components in the same repository or continue with separate repositories.
+
+### Option 1: Separate Repositories
+An advantage of this method is that contributing to this open-source project might be easier when each of the major parts are split into separate repositories, since everything would be a lot more split up the Github issues/ pull requests/ branches would only pertain to that specific part. Syncing the versions of the C.A.T. and the C.A.S. with this approach would either be impossible or require some sort of very complicated CI/CD pipeline setup, so the best solution might be using separate versions. This has the advantage of only incrementing the version when a change is made within the specific part of the code (instead of increasing C.A.T. version whenever C.A.S. has an update). However, the main drawback is that compatibility between versions wouldn't be straightforward for the end-user, which is a big problem for user-friendliness.
+  
+A clear disadvantage of this approach is documentation Fragmentation: Having separate repositories for the C.A.S. and C.A.T. can lead to fragmented documentation. Users or contributors may need to switch between repositories, causing inconvenience and potentially impeding understanding and collaboration.
+
+### Option 2: Single Repository
+With a single repository, versioning becomes simpler. GitHub releases using the tag system can be utilised to manage and track versions, ensuring consistent and straightforward version control. By maintaining having synced versions of the Code Analyzer Service and Code Analyzer Tool, it becomes more user-friendly to ensure compatibility between the two.   
+Another advantage is that keeping the Code Analyser Service and Code Analyzer Tool in the same repository centralises documentation. Users and contributors can access all relevant information in one place, reducing the need to navigate between multiple repositories. 
+
+## Decision Rationale
+After evaluating the advantages and considerations of both options, the decision is to switch over to a monorepo approach for the Code Analyzer Service and Code Analyzer Tool. The main reason being is that having the documentation all in one place, and a synced versioning is a huge user-friendliness benefit. Not being able to easily sync the versions is a deal-breaker, and that's why the polyrepo approach isn't an option.
+
+## Consequences
+We acknowledge that having a monorepo might scare off potential contributors since they're immediately faced with a large codebase with many different services contained within. If we had gone with a polyrepo approach this might've made contributing to this open-source project easier. However, we believe that the advantages of a monorepo approach outweigh this slight benefit that the polyrepo option offers.
+
