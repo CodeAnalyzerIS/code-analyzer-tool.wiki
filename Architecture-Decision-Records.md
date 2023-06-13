@@ -77,20 +77,6 @@ While using separate containers would provide modularity, scalability, and isola
 We acknowledge that this decision to use a single container for the Code Analyzer Service has significant consequences, the main disadvantage being that you're able to scale the two independently. However, the advantages a single container offers through simplicity outweigh these disadvantages in our small-scale application.
 
 
-
-Make use of Roslyn
-pros
-Powerful compiler
-Ready-made API
-Diagnostic, Syntax Kinds, ...
-Easy to do efficient analysis by utilising initialise method of DiagnosticAnalyzers
-Lots of sources of inspiration from existing Roslyn Analyzers
-Possibility of easily incorporating these as plugins
-cons
-strongly coupled to C#/ Visual Basic
-Architecture can be made to allow for non-Roslyn analysis, but then there isn't a framework to make it plugin making easier.
-
-
 # ADR: To use or not to use Roslyn Analyzers for making the C# plugin?
 
 ## Context
