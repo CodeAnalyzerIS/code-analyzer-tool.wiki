@@ -75,3 +75,43 @@ While using separate containers would provide modularity, scalability, and isola
 
 ## Consequences
 We acknowledge that this decision to use a single container for the Code Analyzer Service has significant consequences, the main disadvantage being that you're able to scale the two independently. However, the advantages a single container offers through simplicity outweigh these disadvantages in our small-scale application.
+
+
+
+Make use of Roslyn
+pros
+Powerful compiler
+Ready-made API
+Diagnostic, Syntax Kinds, ...
+Easy to do efficient analysis by utilising initialise method of DiagnosticAnalyzers
+Lots of sources of inspiration from existing Roslyn Analyzers
+Possibility of easily incorporating these as plugins
+cons
+strongly coupled to C#/ Visual Basic
+Architecture can be made to allow for non-Roslyn analysis, but then there isn't a framework to make it plugin making easier.
+
+
+# ADR: To use or not to use Roslyn Analyzers for making the C# plugin?
+
+## Context
+The C.A.T. uses a plugin system to do its analysis. Each plugin is responsible for a specific programming language. To create a plugin which will analyse C# code we are considering to use Roslyn. Roslyn is the C# compiler, it supports compilation with 'Diagnostic Analyzers'. These analyzers are similar to our own 'rule', and we could implement them in a way that's compatible our existing architecture. The question is it's better to write our own analyzers completely from scratch or to assimilate them with the already existing 'Roslyn Analyzers'.
+
+### Pros
+- Powerful compiler: Roslyn provides a robust and feature-rich compiler for C# code analysis, offering extensive capabilities for static analysis. It provides us with easy access to the syntax tree of each source file, a ready-made semantic model, etc.
+
+- Ready-made API: Utilizing Roslyn Analyzers allows us to leverage an existing API specifically designed for code analysis as to not reinvent the wheel.
+
+- Efficient: By utilizing the `initialization` method of Diagnostic Analyzers, we can easily perform efficient code analysis within our plugin. This is because `initialization` tells the compiler to run the analyzer only on the relevant part of the code, instead of letting it run on every single file, which would significantly hurt performance.
+
+- Inspiration: Numerous available open-source Roslyn Analyzer packages can serve as valuable sources of inspiration and guidance for developing our own analysis rules and patterns.
+
+- Existing Roslyn Analyzers: By supporting Roslyn Analyzers we could easily add a whole slew of existing open-source analyzers to our own project, expanding its functionality with almost no effort.
+
+### Cons
+Making our own framework for analysing a language over using Roslyn might be better, since other plugins which support different languages could then utilise this framework. Which would make creating plugins a whole lot more user-friendly. However, this would be quite a time-intensive and complex undertaking.
+
+## Decision Rationale
+We have chosen to make use of Roslyn Analyzers for developing the C# plugin, because of the reasons listed above, and also because we think that developing a custom framework for analysis would simply not be possible within the scope of this application/ internship.
+
+## Consequences
+Not making our own framework for analysis hurts the user-friendliness of creating your own plugin. As each plugin needs to implement its own way to create a syntax tree and semantic model to perform its static analysis. However, this option was simply not possible within the scope of our application/ internship.
