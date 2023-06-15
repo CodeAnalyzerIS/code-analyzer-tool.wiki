@@ -1,6 +1,6 @@
 | Name | Definition |
 | ---- | ---------- |
-| Target codebase | All of the source files contained within the client's repository which gets analyzed by the C.A.T. . |
+| Target codebase | All of the source files contained within the client's repository which get analyzed by the C.A.T. . |
 | Code Analyzer Tool (C.A.T.) | The main application that loads all plugins, executes them and bundles the results from them. |
 | Code Analyzer Service (C.A.S.) | The C.A.S. contains a front and a backend, it processes analysis results provided by the C.A.T. and presents it on a web interface. |
 | Plugin | A program that contains a group of rules pertaining to a specific target language. For example the (built-in) Roslyn plugin contains rules that analyse C# source code. |
