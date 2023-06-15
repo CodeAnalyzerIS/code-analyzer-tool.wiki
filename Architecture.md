@@ -8,7 +8,7 @@ The main application that loads all plugins, executes them and bundles the resul
 The C.A.S. contains a front and a backend, it processes analysis results provided by the C.A.T. and presents it on a web interface. Each user needs to host their own C.A.S., for example on a cloud platform like Microsoft Azure. The backend and frontend are both available through a single Docker image containing both.
 
 ### Backend service
-The backend service simply stores all of the Analysis data on a database. It allows access to the data through an API.
+The backend service simply provides an API for accessing and uploading analysis data. So it receives Analysis data from the C.A.T. through an API endpoint, where it transforms the data, adding extra metadata and removing unnecessary information and stores it away. It stores all of this on a database, which has to be configured by the user.
 
 ### Frontend service
 The frontend service displays the analysis information in a structured way using a web interface. The frontend uses a Single Page Application built with React. It acquires the data from the backend service through API calls. The frontend gets served as a static file by the backend service.
