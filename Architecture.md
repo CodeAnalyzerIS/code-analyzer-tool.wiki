@@ -16,8 +16,8 @@ The C.A.S. contains a front and a backend, it processes analysis results provide
 ## End-user repository
 The repository of the user, which contains the target codebase, in other words it contains the code which gets analyzed by the Code Analyzer Tool. The C.A.T. is a .NET tool, this means that it can be run locally if downloaded through Nuget.org on your local machine. However, this also allows it to be run on a repository through the pipeline. Configuring the pipeline must be done by the users themselves; although, for Github specific users there's a custom Github Action to make this configuration easier.
 
-### Config file
-The repository of the user is also the location where the configuration for the C.A.T. is stored. The config file is a JSON file, which can be configured with the provided JSON schema to allow for autocomplete in the user's IDE for ease of use. The config file contains configurable data such as: the severity of each rule, additional options that get passed over to the rule, the URL of the backend service API, et cetera. The C.A.T. automatically detects and reads the config file if it is stored in the proper location, TODO
+## Config file
+The repository of the user is also the location where the configuration for the C.A.T. is stored. The config file contains configurable data such as: the severity of each rule, additional options that get passed over to the rule, the URL of the backend service API, et cetera. The C.A.T. automatically reads the config file if it is stored in the root of the repository with the filename set to `CATConfig.json`. The config file is a JSON file, which can be configured with the provided JSON schema to allow for autocomplete in the user's IDE for ease of use.
 
 ### Backend service
 The backend service simply provides an API for accessing and uploading analysis data. So it receives Analysis data from the C.A.T. through an API endpoint, where it transforms the data, adding extra metadata and removing unnecessary information and stores it away. It stores all of this on a database, which has to be configured by the user.
