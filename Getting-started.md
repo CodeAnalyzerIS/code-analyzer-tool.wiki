@@ -1,6 +1,6 @@
 # Getting started
 
-## Installation
+## Step 1: Installation
 _Latest versions_  [![NuGet](https://img.shields.io/nuget/v/CodeAnalyzerTool.svg?label=nuget&color=blue&logo=nuget)](https://www.nuget.org/packages/CodeAnalyzerTool/)
 [![dockerhub](https://img.shields.io/docker/v/alexanderwuytsis/code-analyzer-service.svg?label=dockerhub-image&color=blue&logo=docker)](https://hub.docker.com/repository/docker/alexanderwuytsis/code-analyzer-service/general)
 [![Github Container Registry](https://img.shields.io/docker/v/alexanderwuytsis/code-analyzer-service.svg?label=github-image&color=blue&logo=docker)](https://github.com/CodeAnalyzerIS/code-analyzer-tool/pkgs/container/code-analyzer-service)
@@ -76,35 +76,7 @@ For alternative installation methods, refer to the [NuGet page](https://www.nuge
 </tr>
 </table>
 
-### Integration with Github Actions
-To integrate the Code Analyzer Tool into your GitHub Actions workflows, you can use the [Code Analyzer Tool Action](https://github.com/marketplace/actions/code-analyzer-tool-action) available on the GitHub Marketplace.
-
-Example usage in a workflow:
-```yaml
-name: Analyse the code
-on: [push]
-        
-jobs:
-    run-code-analyzer-tool:
-        runs-on: ubuntu-latest
-        steps:
-            - name: Checkout the code
-              uses: actions/checkout@v3.5.2
-            - name: Run Code Analyzer Tool
-              uses: CodeAnalyzerIS/code-analyzer-tool-action@v2.0.0
-```
-
-### Local Usage
-To install the Code Analyzer Tool locally, follow these steps:
-
-Download the dotnet tool from NuGet by running the following command:
-
-```bash
-dotnet tool install --global CodeAnalyzerTool
-```
-For alternative installation methods, refer to the [NuGet page](https://www.nuget.org/packages/CodeAnalyzerTool).
-
-### Code Analyzer Service
+## Step 2: (Optional) Set up frontend (Code Analyzer Service) to easily view analysis results
 After running the tool, you can view the results in the terminal. Additionally, you can set up the Code Analyzer Service to access the results through a web interface.
 
 To do this, you can follow these steps:
@@ -125,7 +97,7 @@ docker pull alexanderwuytsis/code-analyzer-service:0.0.27
 
 By following these steps, you can deploy and access the Code Analyzer Service to conveniently analyze and visualize your code quality results.
 
-## Configuration
+## Step 3: Configuration
 The Code Analyzer Tool requires a configuration file to specify the settings and rules for the analysis. To set up the configuration file, follow these steps:
 
 1. Create a new file in the root of your code repository or project directory. You can either manually create a file called `CATConfig.json`, or use the following command to generate a template:
@@ -190,11 +162,3 @@ Customize the `projectName`, `pluginsPath`, `apiUrl`, `repoUrl`, `failSeverityTh
 The configuration file allows you to customize the rules and settings used by the Code Analyzer Tool. Modify the configuration file as needed to suit your specific code analysis requirements.
 
 Note: For detailed documentation on available configuration options and rule definitions, please refer to the [wiki](https://github.com/CodeAnalyzerIS/code-analyzer-tool/wiki/Configuration) page.
-
-## Custom Plugins
-
-If you're interested in creating custom plugins, you can refer to the [Custom Plugin Example repository](https://github.com/CodeAnalyzerIS/custom-plugin-example) for an example implementation and installation steps. This repository provides a guide and code samples to help you get started with creating your own plugins for the Code Analyzer Tool.
-
-## Custom Roslyn Rule
-
-To add custom Roslyn rules to the tool, check out the [Custom Roslyn Rule Example repository](https://github.com/CodeAnalyzerIS/custom-roslyn-rule-example) for an example rule that can be integrated with the built-in Roslyn Plugin. This repository demonstrates how to create a custom rule using the Roslyn analyzer framework and integrate it into the Code Analyzer Tool.
