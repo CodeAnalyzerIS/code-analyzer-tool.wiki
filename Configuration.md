@@ -17,6 +17,10 @@ To get an empty template, you can copy the following:
   "plugins": []
 }
 ```
+Or you can execute the following command:
+```bash
+code-analyzer-tool --init
+```
 
 ## Example
 An example for an implemented config could be:  
@@ -69,6 +73,11 @@ An example for an implemented config could be:
 
 ## CATSchema
 This [schema](https://github.com/CodeAnalyzerIS/code-analyzer-tool/blob/main/CATSchema.json) can be imported in your json file to help you set up the config by adding autocomplete, and detecting missing required properties.
+
+If you wish to have the schema locally, you can execute the following command:
+```bash
+code-analyzer-tool --generate-schema
+```
 
 ## Configuration properties
 
