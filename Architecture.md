@@ -1,9 +1,6 @@
 
 ![Image](https://github.com/alexanderwuytsIS/csharp_code_analyzer/blob/main/Documentation/Diagrams/Architecture.png)
 
-## End-user repository
-The repository of the user, which contains the target codebase, in other words it contains the code which gets analyzed by the Code Analyzer Tool. The C.A.T. is a .NET tool, this means that it can be run locally if downloaded through Nuget.org on your local machine. However, this also allows it to be run on a repository through the pipeline. Configuring the pipeline must be done by the users themselves; although, for Github specific users there's a custom Github Action to make this configuration easier.
-
 ## Code Analyzer Tool (C.A.T.)
 The main application that loads all plugins, executes them and bundles the results from them. These bundled results are then sent through a REST call to the backend API of the Code Analyzer Service. The C.A.T. runs on the pipeline of each user's repositories
 
@@ -15,6 +12,12 @@ Enforces a specific pattern/ style/ standard throughout the target codebase. Its
 
 ## Code Analyzer Service (C.A.S.)
 The C.A.S. contains a front and a backend, it processes analysis results provided by the C.A.T. and presents it on a web interface. Each user needs to host their own C.A.S., for example on a cloud platform like Microsoft Azure. The backend and frontend are both available through a single Docker image containing both.
+
+## End-user repository
+The repository of the user, which contains the target codebase, in other words it contains the code which gets analyzed by the Code Analyzer Tool. The C.A.T. is a .NET tool, this means that it can be run locally if downloaded through Nuget.org on your local machine. However, this also allows it to be run on a repository through the pipeline. Configuring the pipeline must be done by the users themselves; although, for Github specific users there's a custom Github Action to make this configuration easier.
+
+### Config file
+The repository of the user is also the location where the configuration for the C.A.T. is stored. The config file is a JSON file, which can be configured with the provided JSON schema to allow for autocomplete in the user's IDE for ease of use. The config file contains configurable data such as: the severity of each rule, additional options that get passed over to the rule, the URL of the backend service API, et cetera. The C.A.T. automatically detects and reads the config file if it is stored in the proper location, TODO
 
 ### Backend service
 The backend service simply provides an API for accessing and uploading analysis data. So it receives Analysis data from the C.A.T. through an API endpoint, where it transforms the data, adding extra metadata and removing unnecessary information and stores it away. It stores all of this on a database, which has to be configured by the user.
