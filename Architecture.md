@@ -1,6 +1,9 @@
 
 ![Image](https://github.com/alexanderwuytsIS/csharp_code_analyzer/blob/main/Documentation/Diagrams/Architecture.png)
 
+## End-user repository
+The repository of the user, which contains the target codebase, in other words it contains the code which gets analyzed by the Code Analyzer Tool. The C.A.T. is a .NET tool, this means that it can be run locally if downloaded through Nuget.org on your local machine. However, this also allows it to be run on a repository through the pipeline. Configuring the pipeline must be done by the users themselves; although, for Github specific users there's a custom Github Action to make this configuration easier.
+
 ## Code Analyzer Tool (C.A.T.)
 The main application that loads all plugins, executes them and bundles the results from them. These bundled results are then sent through a REST call to the backend API of the Code Analyzer Service. The C.A.T. runs on the pipeline of each user's repositories
 
