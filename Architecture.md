@@ -25,3 +25,5 @@ The backend service simply provides an API for accessing and uploading analysis 
 ### Frontend service
 The frontend service displays the analysis information in a structured way using a web interface. The frontend uses a Single Page Application built with React. It acquires the data from the backend service through API calls. The frontend gets served as a static file by the backend service.
 
+## Deployment platform (e.g. Microsoft Azure)
+The C.A.S. needs to be deployed by the user themself. It is up to the user to choose which platform to use, the provided Docker container can be run on local machines, servers or in a cloud environment.
