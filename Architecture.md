@@ -1,5 +1,5 @@
 
-![Image](https://github.com/alexanderwuytsIS/csharp_code_analyzer/blob/main/Documentation/Diagrams/Architecture.png)
+![Image](https://raw.githubusercontent.com/CodeAnalyzerIS/code-analyzer-tool/main/Documentation/Diagrams/Architecture.png)
 
 ## Code Analyzer Tool (C.A.T.)
 The main application that loads all plugins, executes them and bundles the results from them. These bundled results are then sent through a REST call to the backend API of the Code Analyzer Service. The C.A.T. runs on the pipeline of each user's repositories
