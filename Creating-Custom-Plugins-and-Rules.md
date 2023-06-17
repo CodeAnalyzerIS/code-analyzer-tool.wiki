@@ -68,20 +68,20 @@ We added 3 new properties to the `RoslynRule` class that need to be implemented 
 - Severity
 
 All these properties are added for the customization through the config file.  
-The RuleName property indicates which ruleName should be used in the config file to configure and enable the rule.  
+The `RuleName` property indicates which `ruleName` should be used in the config file to configure and enable the rule.  
 
-To initialise the Options, Severity, and SupportedDiagnostic properties, we suggest creating a default constructor which initialises these properties.  
-Other than our custom properties, you can follow the DiagnosticAnalyzer guidelines
+To initialise the `Options`, `Severity`, and `SupportedDiagnostic` properties, we suggest creating a default constructor which initialises these properties.  
+Other than our custom properties, you can follow the `DiagnosticAnalyzer` guidelines
 
 ## How to use/install the custom plugin
 
 The first important step is to edit the `.csproj` of the project to allow for the dependencies to be generated as `.dll`'s as well.  
 This can be accomplished by doing the following:  
-Add the following line to the PropertyGroup  
+Add the following line to the `PropertyGroup`  
 ```xml
 <EnableDynamicLoading>true</EnableDynamicLoading>
 ```
-The PropertyGroup could look something like this:  
+The `PropertyGroup` could look something like this:  
 ```xml
 <PropertyGroup>
     <TargetFramework>net7.0</TargetFramework>
@@ -105,12 +105,7 @@ Your package reference could look like this:
 After you have done these configurations, you can build the project but make sure the `.csproj` changes were saved.  
 
 Once the files were generated, go to the directory where they were generated and copy them all.  
-Then paste the files in the plugin folder which is specified by the configuration file (more information on that can be found [here](https://github.com/CodeAnalyzerIS/code-analyzer-tool/wiki/Configuration))   
-
-Our example for the directory structure was:  
-rootOfRepository/CAT/Roslyn/rules/LicenseCheck/
+Then paste the files in the plugin folder which is specified by the configuration file (more information on that can be found [here](https://github.com/CodeAnalyzerIS/code-analyzer-tool/wiki/Configuration)) but make sure to use the `rules` folder in the Roslyn plugin folder and then use the name specified in the rule as `RuleName` as foldername for the rule files.     
   
-IMPORTANT:  
-Make sure to use the 'rules' folder in the Roslyn plugin folder and then use the name specified in the rule as `RuleName` as foldername for the rule files.  
 
 If you run the tool now, the custom rule should be implemented by the tool.
