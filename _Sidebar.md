@@ -1,0 +1,8 @@
+- [Home](Home)
+- [Getting Started](Getting-started)
+- [Configuration](Configuration)
+- [Architecture](Architecture)
+- [Architecture Descision Records](Architecture-Decision-Records)
+- [Creating Custom Rules and Plugins](Creating-Custom-Plugins-and-Rules)
+- [Scope](Scope)
+- [Terminology](Terminology)
