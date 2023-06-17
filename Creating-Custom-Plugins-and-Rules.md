@@ -5,7 +5,7 @@ In this repository you can find an example of a custom Plugin which can be added
 
 ## How to create your own custom plugin?
 
-To create your own custom plugin, you have add the following nuget package to your project:  https://www.nuget.org/packages/CodeAnalyzerTool.API  
+To create your own custom plugin, you have add the following [nuget package](https://www.nuget.org/packages/CodeAnalyzerTool.API) to your project.  
 
 This nuget package contains an API with a interface called `IPlugin` which should be implemented in your own custom Plugin `Class`.  
 The interface contains only a single method, `Analyze` in which you will return the results of your analysis in the form of `Task<IEnumerable<AnalysisResult>>`.  
@@ -58,7 +58,7 @@ In this repository you can find an example for a custom Roslyn Rule which can be
 
 ## How to create your own custom rule?
 
-To create your own custom rule, you have to install the following [nuget](https://www.nuget.org/packages/CodeAnalyzerTool.RoslynPlugin.API) package to your project:    
+To create your own custom rule, you have to install the following [nuget package](https://www.nuget.org/packages/CodeAnalyzerTool.RoslynPlugin.API) to your project.    
 
 This nuget package contains an API with an abstract class called `RoslynRule` which should be inherited from in your custom rule class.  
 The abstract `RoslynRule` class inherits from the `DiagnosticAnalyzer` abstract class that is created by the Roslyn API.  
@@ -105,7 +105,7 @@ Your package reference could look like this:
 After you have done these configurations, you can build the project but make sure the `.csproj` changes were saved.  
 
 Once the files were generated, go to the directory where they were generated and copy them all.  
-Then paste the files in the plugin folder which is specified by the configuration file (more information on that can be found here: https://github.com/CodeAnalyzerIS/code-analyzer-tool/wiki/Configuration)  
+Then paste the files in the plugin folder which is specified by the configuration file (more information on that can be found [here](https://github.com/CodeAnalyzerIS/code-analyzer-tool/wiki/Configuration))   
 
 Our example for the directory structure was:  
 rootOfRepository/CAT/Roslyn/rules/LicenseCheck/
