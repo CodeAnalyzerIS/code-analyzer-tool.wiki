@@ -7,7 +7,7 @@ In [this repository](https://github.com/CodeAnalyzerIS/custom-plugin-example) yo
 
 To create your own custom plugin, you have add the following [nuget package](https://www.nuget.org/packages/CodeAnalyzerTool.API) to your project.  
 
-This nuget package contains an API with a interface called `IPlugin` which should be implemented in your own custom Plugin `Class`.  
+This nuget package contains an API with an interface called `IPlugin` which should be implemented in your own custom Plugin `Class`.  
 The interface contains only a single method, `Analyze` in which you will return the results of your analysis in the form of `Task<IEnumerable<AnalysisResult>>`.  
 
 To enable and configure the plugin you must add the necessary information to the `plugins` list inside the config file. More information about configuration can be found [here](https://github.com/CodeAnalyzerIS/code-analyzer-tool/wiki/Configuration).
