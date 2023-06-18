@@ -1,7 +1,7 @@
 # Custom Plugin Example
 
-As is explained in the Code Analyzer Tool (C.A.T.) repository: it is possible to extend the functionality of the analysis by creating your own plugins. More information can be found in the C.A.T. [documentation](https://github.com/CodeAnalyzerIS/code-analyzer-tool/wiki).  
-In this repository you can find an example of a custom Plugin which can be added to the Code Analyzer Tool.  
+It is possible to extend the functionality of the analysis by creating your own plugins.  
+In [this repository](https://github.com/CodeAnalyzerIS/custom-plugin-example) you can find an example of a custom Plugin which can be added to the Code Analyzer Tool.  
 
 ## How to create your own custom plugin?
 
