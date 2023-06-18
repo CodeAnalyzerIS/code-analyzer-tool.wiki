@@ -54,7 +54,7 @@ If you run the tool after doing these steps, the custom Plugin should automatica
 
 # Custom Roslyn Rule Example
 
-In this repository you can find an example for a custom Roslyn Rule which can be added to the Code Analyzer Tool.  
+Custom rules can be written to extend the functionality of the built-in Roslyn plugin (which serves as the plugin that analyzes C# code). In [this repository](https://github.com/CodeAnalyzerIS/custom-roslyn-rule-example) you can find an example of a custom Roslyn Rule which can be added to the Code Analyzer Tool.  
 
 ## How to create your own custom rule?
 
