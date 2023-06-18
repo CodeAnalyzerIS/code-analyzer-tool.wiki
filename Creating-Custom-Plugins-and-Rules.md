@@ -73,7 +73,7 @@ The `RuleName` property indicates which `ruleName` should be used in the config 
 To initialise the `Options`, `Severity`, and `SupportedDiagnostic` properties, we suggest creating a default constructor which initialises these properties.  
 Other than our custom properties, you can follow the `DiagnosticAnalyzer` guidelines
 
-## How to use/install the custom plugin
+## How to use/install the custom rule
 
 The first important step is to edit the `.csproj` of the project to allow for the dependencies to be generated as `.dll`'s as well.  
 This can be accomplished by doing the following:  
