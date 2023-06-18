@@ -16,7 +16,7 @@ In addition to the built-in rules, the Code Analyzer Tool supports custom plugin
 
 ## Community and Contributions
 
-The Code Analyzer Tool Wiki thrives on community involvement. Share your knowledge, and contribute to the improvement of the tool. Whether it's suggesting new rules, reporting bugs, or collaborating on plugin development, your input is valuable. 
+The Code Analyzer Tool Wiki thrives on community involvement. Share your knowledge, and contribute to the improvement of the tool. Whether it's suggesting new rules, reporting bugs, or collaborating on plugin development, your input is valuable. To add a feature, please open a pull request and we will validate the quality to see if there are changes to be made or not.
 
 ## Conclusion
 
