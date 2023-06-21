@@ -4,6 +4,5 @@
 - [Architecture](Architecture)
 - [Architecture Descision Records](Architecture-Decision-Records)
 - [Creating Custom Rules and Plugins](Creating-Custom-Plugins-and-Rules)
-- [Scope](Scope)
 - [Contributing](Contributing)
 - [Terminology](Terminology)
